@@ -1,0 +1,44 @@
+{
+  "subjects": {
+    "platform": {
+      "base": "73cead8449dd803a3f911435c53a05c004848c65",
+      "head": "2c386b76e1f2d070bd3823df212d1bdbfc68a5eb",
+      "tree": "72a6a9f450896ed26d8d7cb9c7b31b1d082b5af8",
+      "digest": "b8ffb3ca57af26ea5e63fd889ec3d969ff66fa97e01a8e0514a47453eb8f773a"
+    },
+    "host": {
+      "base": "049b28affab53cf9dc7d5206a8af3fd007823422",
+      "head": "d5a05871444e6383125949535d71460581eadc4a",
+      "tree": "fd21e9aa3422837939fbe84957641d66f880930c",
+      "digest": "922eea85f496dc3d8eb6e892d5b92053dadbe712f1cefd598bf425887187d1fb"
+    },
+    "docs": {
+      "base": "199cb97099a72fc845ba42625c22d6020dc50452",
+      "head": "7fec907c2e6e1e89329f2d8c5476d395f4930924",
+      "tree": "259edda052f4e54d1ee682a4272aa201319bf877",
+      "digest": "8bb18832b1b3d0c0c95d00212865ea77eb9b8f5cd247ab9b99939c4837d38fbb"
+    },
+    "windows": {
+      "head": "5bbb6a1c514ca98c638005de41922c228e115482",
+      "tree": "5a6fe93a8a0e47c118530751d4c92eda2657f818",
+      "disposition": "Unchanged main. No pending runtime delta."
+    },
+    "evals": {
+      "head": "b0aee9f7077e90aa5169c6ec28081803a58a2ba6",
+      "tree": "3edc2fc3bc8672ee6bd101372e1190bbe85ca5a5",
+      "disposition": "Unchanged main. No pending runtime delta."
+    }
+  },
+  "staging": {
+    "head": "118a2a83ff7ac60c2b5b5878a29a24694d1b6615",
+    "tree": "8e64833b1e41d8bb9b19bfd1c97f4999082fd105"
+  },
+  "pins": {
+    "renderer": "111a6d89a466f35dad9ed5fd05623aa9edc1db6d",
+    "dxvk": "e3386161a0fd2ae4ea3eaae0f559cf08ee705678",
+    "host_so": "0642b46dd5fc8956024c63511c3aeef32839592e8bcc85999941802f383acc84"
+  },
+  "profile": "llvmpipe 64x64 RGBA8",
+  "hardware": "NOT_ESTABLISHED",
+  "kit": "SUSPENDED_PENDING_DEBT"
+}
