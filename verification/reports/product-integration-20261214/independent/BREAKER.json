@@ -1,0 +1,128 @@
+{
+  "id": "FB-PRODUCT-INTEGRATION-20261214-HOST",
+  "type": "BREAKER_REPORT",
+  "producer": "FRESH_BREAKER",
+  "role": "FRESH_BREAKER",
+  "authority": "MANUAL_AUTHORITY",
+  "commit_sha": "d5a05871444e6383125949535d71460581eadc4a",
+  "tree_sha": "fd21e9aa3422837939fbe84957641d66f880930c",
+  "review_subject_digest": "922eea85f496dc3d8eb6e892d5b92053dadbe712f1cefd598bf425887187d1fb",
+  "created_at": "2026-12-14T12:04:18.798002+00:00",
+  "active": true,
+  "verdict": "READY_FOR_OWNER_ACCEPTANCE",
+  "scope": "Independent exact combined platform/host/docs main-port review: prospective Builder lifecycle restart, preserved original/upstream boundaries, bounded local software IPC/core, standalone additive v0.4 governance validation.",
+  "combination": {
+    "platform": {
+      "commit_sha": "2c386b76e1f2d070bd3823df212d1bdbfc68a5eb",
+      "tree_sha": "72a6a9f450896ed26d8d7cb9c7b31b1d082b5af8",
+      "review_subject_digest": "b8ffb3ca57af26ea5e63fd889ec3d969ff66fa97e01a8e0514a47453eb8f773a"
+    },
+    "host": {
+      "commit_sha": "d5a05871444e6383125949535d71460581eadc4a",
+      "tree_sha": "fd21e9aa3422837939fbe84957641d66f880930c",
+      "review_subject_digest": "922eea85f496dc3d8eb6e892d5b92053dadbe712f1cefd598bf425887187d1fb"
+    },
+    "docs": {
+      "commit_sha": "7fec907c2e6e1e89329f2d8c5476d395f4930924",
+      "tree_sha": "259edda052f4e54d1ee682a4272aa201319bf877",
+      "review_subject_digest": "8bb18832b1b3d0c0c95d00212865ea77eb9b8f5cd247ab9b99939c4837d38fbb"
+    }
+  },
+  "checks": [
+    {
+      "name": "immutable_native_git_bash_trusted_launchers",
+      "result": "PASS",
+      "detail": "All three immutable HEAD launchers, exact canonical origin/main bases, pinned validator/runner objects; trusted logs retained."
+    },
+    {
+      "name": "new_restart_edge_focused_native",
+      "result": "PASS",
+      "tests": 2,
+      "seconds": 84.261
+    },
+    {
+      "name": "independently_authored_restart_authority_and_later_grant_laundering",
+      "result": "PASS",
+      "cases": 2,
+      "detail": "Trusted runner rejected OWNER restart and missing restart policy subsequently granted, even using base=HEAD."
+    },
+    {
+      "name": "docs_v04_standalone_native",
+      "result": "PASS",
+      "detail": "396 original records x14 fields, immutable original Git files/prefix, 35 invariants,43 phases,10 AKT,52 documentary entries and 123 PDF pages/source hashes."
+    },
+    {
+      "name": "docs_v04_source_boundary_regressions_native",
+      "result": "PASS",
+      "tests": 13,
+      "seconds": 4.162
+    },
+    {
+      "name": "up003_native_regressions",
+      "result": "PASS",
+      "tests": 13,
+      "seconds": 0.166
+    },
+    {
+      "name": "upstream_original_audit",
+      "result": "PASS",
+      "detail": "8 actual pinned repositories/submodules, clean status, fsck, retained original license/baseline blobs, regular file inventory plus symlinks checked."
+    },
+    {
+      "name": "independent_ipc_build",
+      "result": "PASS",
+      "detail": "New /var/tmp/sg-breaker-ipc.I3xXkOTu/build; freshly compiled execution.cpp and neptune.c against read-only freshly rebuilt pinned /var/tmp/sg-main.ncEY5wnr. host.so SHA256 0642b46dd5fc8956024c63511c3aeef32839592e8bcc85999941802f383acc84."
+    },
+    {
+      "name": "real_separate_process_demo_restart",
+      "result": "PASS",
+      "detail": "Both fresh workers verified all4096 RGBA pixels blue/green/red, backend completion, drain cancel,resource cleanup,old references rejected after restart,distinct client/host PIDs."
+    },
+    {
+      "name": "real_ipc_adversarial",
+      "result": "PASS",
+      "tests": 14,
+      "seconds": 223.764,
+      "detail": "Malformed headers/replies,fragmentation/batches,duplicate mutation,live invalid input,whole-frame deadline,slow reader,lost response,client loss,host crash,reopen constraints."
+    },
+    {
+      "name": "real_core_qualification",
+      "result": "PASS",
+      "detail": "Ten CPU cases incl software rejection,missing backend,wrong identity,omitted clear sentinel,map-busy,injected timeout; independent local green/red pixels and lifecycle/recovery."
+    },
+    {
+      "name": "unsuitable_wsl_native_git_worktree_focused_attempts",
+      "result": "ENVIRONMENT_ERROR_RETAINED",
+      "detail": "Native .git D:/ pointer invalid in Linux; mounted Windows copied fixture policy mode100755 rejected as required. Corrected executor to native; no PASS inferred from failed attempts."
+    },
+    {
+      "name": "additional_full_native_background_scheduler",
+      "result": "NOT_USED_FOR_VERDICT",
+      "detail": "Previously launched sequential platform/host/docs full suite still running at report creation (tool session45535); no interruption, no claimed result."
+    }
+  ],
+  "limitations": [
+    "Manual role separation is contextual, not cryptographic human identity.",
+    "No global product/phase approval; no hardware/WAN/WDDM/Steam/upload/draw/cloud/Kit claims.",
+    "No remote CI/hosting controls/Owner acceptance/merge/post-merge evidence independently established here; those remain separate required authorities.",
+    "Broader Builder native suite results must be satisfied separately; background additional native observations are not claimed.",
+    "Fresh upstream base was rebuilt by Builder this turn; independently audited as read-only and independently rebuilt IPC only, not a second complete upstream build."
+  ],
+  "findings": [],
+  "unproven_assumptions": [
+    "Installed Git-for-Windows host and installed Mesa llvmpipe ICD are trusted environment prerequisites."
+  ],
+  "evidence": {
+    "archive": "host/verification/reports/product-integration-20261214/independent/breaker-raw.zip",
+    "sha256": "11bd488eb3d4ddb662ca4e0f0258fe194101555d315da72b857c73a5e98e0864",
+    "runtime_temp": "/var/tmp/sg-breaker-ipc.I3xXkOTu",
+    "binary_and_pixel_payloads_excluded": true
+  },
+  "transition_authorization": {
+    "from": "INDEPENDENT_REVIEW_PENDING",
+    "to": "READY_FOR_OWNER_ACCEPTANCE",
+    "authority": "FRESH_BREAKER",
+    "authorized": true,
+    "detail": "I explicitly authorize the parent integration operator to record this scoped Fresh Breaker READY transition for this exact digest/combination. This delegates recording only; it grants no OWNER acceptance or merge authority."
+  }
+}
