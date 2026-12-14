@@ -243,3 +243,10 @@ evidence. Restart reruns the same immutable-history checks, with no acceptance
 cache or retry waiver. Changes to validator/policy/tests remain material and must
 receive fresh independent review before Owner Acceptance or integration. Steward
 may replace this implementation only while preserving these explicit boundaries.
+
+## New material after verified integration
+
+Only BUILDER may start a new BUILDING cycle from POST_MERGE_VERIFIED.
+The edge must be present in that commit's policy. Historical transitions
+retain their own policies. Retire active evidence and the previous merge SHA.
+A new cycle requires fresh review, Owner acceptance and post-merge proof.

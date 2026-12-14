@@ -175,6 +175,22 @@ class LifecycleHistoryTests(unittest.TestCase):
         self.accepted();self.record('INDEPENDENT_REVIEW_PENDING','BUILDING','BUILDER',commit=False)
         self.check(False);self.check(False,trusted=True)
 
+    def test_new_work_after_verified_merge(self):
+        self.accepted()
+        self.record('MERGED','ACCEPTED','MERGE_HOSTING_GATE')
+        self.record('POST_MERGE_VERIFIED','MERGED','POST_MERGE_WORKFLOW')
+        self.record('BUILDING','POST_MERGE_VERIFIED','BUILDER',material=True)
+        self.check(True,trusted=True)
+        self.record('INDEPENDENT_REVIEW_PENDING','BUILDING','BUILDER')
+        self.check(True)
+
+    def test_verified_merge_cannot_jump_to_review(self):
+        self.accepted()
+        self.record('MERGED','ACCEPTED','MERGE_HOSTING_GATE')
+        self.record('POST_MERGE_VERIFIED','MERGED','POST_MERGE_WORKFLOW')
+        self.record('INDEPENDENT_REVIEW_PENDING','POST_MERGE_VERIFIED','BUILDER')
+        self.check(False,trusted=True)
+
     def test_merged_post_merge_and_failure_recovery_histories(self):
         self.accepted();self.record('MERGED','ACCEPTED','MERGE_HOSTING_GATE');self.check(True)
         merged=self.b.head();self.record('POST_MERGE_VERIFIED','MERGED','POST_MERGE_WORKFLOW')

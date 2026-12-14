@@ -1,0 +1,510 @@
+{
+  "schema_version": "spangpu-upstream-baseline/1",
+  "baseline_id": "UP-003-20261022-neptune-linux-x86_64",
+  "status": "PROPOSED_BUILDER_EVIDENCE",
+  "created_at": "2026-10-22T09:52:19.639068+00:00",
+  "gate": "GATE-000",
+  "phase_authorization": "Bounded Owner-authorized evidence subproof; PHASE-001 remains NOT_AUTHORIZED",
+  "upstream": {
+    "upstream_name": "virglrenderer",
+    "project_name": "Neptune virglrenderer",
+    "owner": "utmapp",
+    "upstream_url": "https://github.com/utmapp/virglrenderer",
+    "upstream_commit": "111a6d89a466f35dad9ed5fd05623aa9edc1db6d",
+    "upstream_tree": "0359021474f2df92508ac006b9a04dec036031a9",
+    "upstream_tag": null,
+    "tag_verified_to_commit": false,
+    "retrieved_at": "2026-10-22T09:52:19.639068+00:00",
+    "license_files": [
+      {
+        "path": "licenses/dxvk-LICENSE",
+        "sha256": "a5cb1a6ded7d2d7e92d550ba28edd21be2d1d4044662b399887351023e30ce64"
+      },
+      {
+        "path": "licenses/virglrenderer-COPYING",
+        "sha256": "3b32caf16e2402c2aff2b716858713f3e1feded85c25e71bf829816ee5009402"
+      }
+    ],
+    "submodules": [],
+    "candidate_rationale": "Exact Neptune revision retaining optional vtest and matching pre-descriptor DXVK native header ABI; not a claim of latest release"
+  },
+  "sdk": {
+    "url": "https://github.com/osy/dxvk",
+    "commit": "e3386161a0fd2ae4ea3eaae0f559cf08ee705678",
+    "role": "configure-generated header-only partial_dependency; not UP-004 runtime baseline",
+    "submodules": [
+      {
+        "path": "include/native/directx",
+        "commit": "9df86f2341616ef1888ae59919feaa6d4fad693d",
+        "url": "https://github.com/Joshua-Ashton/mingw-directx-headers"
+      },
+      {
+        "path": "include/spirv",
+        "commit": "04f10f650d514df88b76d25e83db360142c7b174",
+        "url": "https://github.com/KhronosGroup/SPIRV-Headers.git"
+      },
+      {
+        "path": "include/vulkan",
+        "commit": "5d94bb4dcc968cccce1f601324fcaf3eda92a52b",
+        "url": "https://github.com/KhronosGroup/Vulkan-Headers"
+      },
+      {
+        "path": "subprojects/dxbc-spirv",
+        "commit": "0e79a703db8b23004c77dbabacf25ed2d41f0bd9",
+        "url": "https://github.com/doitsujin/dxbc-spirv.git"
+      },
+      {
+        "path": "subprojects/dxbc-spirv/submodules/spirv_headers",
+        "commit": "c8ad050fcb29e42a2f57d9f59e97488f465c436d",
+        "url": "https://github.com/KhronosGroup/SPIRV-Headers.git"
+      },
+      {
+        "path": "subprojects/libdisplay-info",
+        "commit": "275e6459c7ab1ddd4b125f28d0440716e4888078",
+        "url": "https://github.com/doitsujin/libdisplay-info.git"
+      }
+    ],
+    "pkg_config": "Meson-generated dxvk-dxgi-uninstalled.pc",
+    "breaking_successor": "389d26b360b0080f4ffe816779960745434aef6a"
+  },
+  "toolchain": {
+    "os": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.5 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo\n",
+    "kernel": "Linux Desktop 6.6.114.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Mon Dec  1 20:46:23 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux",
+    "machine": "d443329cea024555ad0fd8ba644f4614",
+    "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "linker": "GNU ld (GNU Binutils for Ubuntu) 2.42\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis program is free software; you may redistribute it under the terms of\nthe GNU General Public License version 3 or (at your option) a later version.\nThis program has absolutely no warranty.",
+    "meson": "1.3.2",
+    "ninja": "1.11.1",
+    "python": "Python 3.12.3",
+    "pkg_config": "1.8.1",
+    "epoxy": "1.5.10",
+    "packages": "binutils\t2.42-4ubuntu2.10\ng++-13\t13.3.0-6ubuntu2~24.04.1\ngcc-13\t13.3.0-6ubuntu2~24.04.1\nlibc6\t2.39-0ubuntu8.9\nlibc6-dev\t2.39-0ubuntu8.9\nlibepoxy-dev\t1.5.10-1build1\nlibepoxy0\t1.5.10-1build1\npkg-config\t1.8.1-2build1\npython3\t3.12.3-0ubuntu2.1\npython3-yaml\t6.0.1-2build2",
+    "pyyaml": "6.0.1",
+    "pyyaml_package": "python3-yaml 6.0.1-2build2",
+    "architecture": "x86_64",
+    "glslang": "15.1.0-2~ubuntu0.24.04.2",
+    "immutable_image": false
+  },
+  "package_archives": [
+    {
+      "file": "meson_1.3.2-1ubuntu1_all.deb",
+      "bytes": 603950,
+      "sha256": "5a9ab497255cc51f97866c359fc5cc75a1be4890ad376e471ca45d76bbea4803"
+    },
+    {
+      "file": "ninja-build_1.11.1-2_amd64.deb",
+      "bytes": 128926,
+      "sha256": "6a17f76a0f75586f1292f6c61a9b07fd0dec963baf6a102b17673f601c6b323a"
+    },
+    {
+      "file": "glslang-tools_15.1.0-2~ubuntu0.24.04.2_amd64.deb",
+      "sha256": "8767bba0e4cc781a5de0da3e662f656664cc3b8de2399aef6755bac61137727e"
+    }
+  ],
+  "environment": {
+    "LC_ALL": "C",
+    "LANG": "C",
+    "TZ": "UTC",
+    "SOURCE_DATE_EPOCH": "1785038760",
+    "CC": "/usr/bin/gcc",
+    "CXX": "/usr/bin/g++",
+    "CFLAGS": "-O2 -ffile-prefix-map=<independent-build-root>=/build -fdebug-prefix-map=<independent-build-root>=/build",
+    "LDFLAGS": "-Wl,--build-id=sha1",
+    "PKG_CONFIG_PATH": "<SDK-build>/meson-uninstalled",
+    "PATH": "<temporary-glslang>/usr/bin:<temporary-meson-ninja>/usr/bin:/usr/bin:/bin",
+    "PYTHONPATH": "<temporary-meson-ninja>/usr/lib/python3/dist-packages"
+  },
+  "feature_flags": [
+    "neptune=true",
+    "venus=false",
+    "platforms=[]",
+    "vtest=false",
+    "tests=false",
+    "video=false",
+    "drm-renderers=[]",
+    "tracing=none",
+    "buildtype=release",
+    "b_ndebug=false",
+    "wrap-mode=nodownload",
+    "prefix=/usr"
+  ],
+  "builds": [
+    {
+      "id": 1,
+      "source_commit": "111a6d89a466f35dad9ed5fd05623aa9edc1db6d",
+      "source_tree": "0359021474f2df92508ac006b9a04dec036031a9",
+      "clean_source": true,
+      "independent_fetch": true,
+      "root": "/tmp/spangpu-up003-v2-wzsa06_s/build1",
+      "commands": [
+        {
+          "name": "b1-init",
+          "argv": [
+            "git",
+            "init",
+            "/tmp/spangpu-up003-v2-wzsa06_s/build1/source"
+          ],
+          "cwd": "None",
+          "exit_code": 0,
+          "seconds": 0.05064582824707031
+        },
+        {
+          "name": "b1-remote",
+          "argv": [
+            "git",
+            "remote",
+            "add",
+            "origin",
+            "https://github.com/utmapp/virglrenderer"
+          ],
+          "cwd": "/tmp/spangpu-up003-v2-wzsa06_s/build1/source",
+          "exit_code": 0,
+          "seconds": 0.018834590911865234
+        },
+        {
+          "name": "b1-fetch",
+          "argv": [
+            "git",
+            "fetch",
+            "--depth=1",
+            "origin",
+            "111a6d89a466f35dad9ed5fd05623aa9edc1db6d"
+          ],
+          "cwd": "/tmp/spangpu-up003-v2-wzsa06_s/build1/source",
+          "exit_code": 0,
+          "seconds": 1.4124360084533691
+        },
+        {
+          "name": "b1-checkout",
+          "argv": [
+            "git",
+            "checkout",
+            "--detach",
+            "FETCH_HEAD"
+          ],
+          "cwd": "/tmp/spangpu-up003-v2-wzsa06_s/build1/source",
+          "exit_code": 0,
+          "seconds": 0.08173894882202148
+        },
+        {
+          "name": "b1-configure",
+          "argv": [
+            "meson",
+            "setup",
+            "--wrap-mode=nodownload",
+            "--buildtype=release",
+            "--prefix=/usr",
+            "-Db_ndebug=false",
+            "-Dneptune=true",
+            "-Dvenus=false",
+            "-Dplatforms=[]",
+            "-Dvtest=false",
+            "-Dtests=false",
+            "-Dvideo=false",
+            "-Ddrm-renderers=[]",
+            "-Dtracing=none",
+            "/tmp/spangpu-up003-v2-wzsa06_s/build1/build",
+            "/tmp/spangpu-up003-v2-wzsa06_s/build1/source"
+          ],
+          "cwd": "None",
+          "exit_code": 0,
+          "seconds": 8.82087254524231
+        },
+        {
+          "name": "b1-compile",
+          "argv": [
+            "meson",
+            "compile",
+            "-C",
+            "/tmp/spangpu-up003-v2-wzsa06_s/build1/build",
+            "-j",
+            "2"
+          ],
+          "cwd": "None",
+          "exit_code": 0,
+          "seconds": 44.35362768173218
+        },
+        {
+          "name": "b1-status",
+          "argv": [
+            "git",
+            "status",
+            "--porcelain"
+          ],
+          "cwd": "/tmp/spangpu-up003-v2-wzsa06_s/build1/source",
+          "exit_code": 0,
+          "seconds": 0.08168458938598633
+        },
+        {
+          "name": "b1-source-archive",
+          "argv": [
+            "git",
+            "archive",
+            "--format=tar",
+            "--output=/mnt/c/Users/sever/AppData/Local/Temp/spangpu-up003-v2-20261022/build1/source.tar",
+            "HEAD"
+          ],
+          "cwd": "/tmp/spangpu-up003-v2-wzsa06_s/build1/source",
+          "exit_code": 0,
+          "seconds": 0.3072240352630615
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "src/libvirglrenderer.so.1.11.0",
+          "size": 1613312,
+          "sha256": "b93402244a821fdb97382a152e414ca6bbb873d1a273de1d054bf3d4ed981968"
+        },
+        {
+          "path": "server/virgl_render_server",
+          "size": 1025816,
+          "sha256": "a4348161866717b1892a5d302ecd1b37193629f516e88a390bee217acd2b7eb9"
+        }
+      ],
+      "source_archive_sha256": "958cde807d0c1430dd38bd99a530724d7d976b0ec22890330e9a423b0d0bd2c9",
+      "config_sha256": "0a49e5106401384978f9808e6297787df7c179371e1c36eb7fccbbd22dc2af34",
+      "smoke": {
+        "name": "smoke-build1",
+        "argv": [
+          "/tmp/spangpu-up003-smoke-yqymnacj/smoke",
+          "/mnt/c/Users/sever/AppData/Local/Temp/spangpu-up003-v2-20261022/build1/src/libvirglrenderer.so.1.11.0"
+        ],
+        "exit_code": 0
+      }
+    },
+    {
+      "id": 2,
+      "source_commit": "111a6d89a466f35dad9ed5fd05623aa9edc1db6d",
+      "source_tree": "0359021474f2df92508ac006b9a04dec036031a9",
+      "clean_source": true,
+      "independent_fetch": true,
+      "root": "/tmp/spangpu-up003-v2-wzsa06_s/build2",
+      "commands": [
+        {
+          "name": "b2-init",
+          "argv": [
+            "git",
+            "init",
+            "/tmp/spangpu-up003-v2-wzsa06_s/build2/source"
+          ],
+          "cwd": "None",
+          "exit_code": 0,
+          "seconds": 0.024335622787475586
+        },
+        {
+          "name": "b2-remote",
+          "argv": [
+            "git",
+            "remote",
+            "add",
+            "origin",
+            "https://github.com/utmapp/virglrenderer"
+          ],
+          "cwd": "/tmp/spangpu-up003-v2-wzsa06_s/build2/source",
+          "exit_code": 0,
+          "seconds": 0.018291473388671875
+        },
+        {
+          "name": "b2-fetch",
+          "argv": [
+            "git",
+            "fetch",
+            "--depth=1",
+            "origin",
+            "111a6d89a466f35dad9ed5fd05623aa9edc1db6d"
+          ],
+          "cwd": "/tmp/spangpu-up003-v2-wzsa06_s/build2/source",
+          "exit_code": 0,
+          "seconds": 1.3534984588623047
+        },
+        {
+          "name": "b2-checkout",
+          "argv": [
+            "git",
+            "checkout",
+            "--detach",
+            "FETCH_HEAD"
+          ],
+          "cwd": "/tmp/spangpu-up003-v2-wzsa06_s/build2/source",
+          "exit_code": 0,
+          "seconds": 0.09859895706176758
+        },
+        {
+          "name": "b2-configure",
+          "argv": [
+            "meson",
+            "setup",
+            "--wrap-mode=nodownload",
+            "--buildtype=release",
+            "--prefix=/usr",
+            "-Db_ndebug=false",
+            "-Dneptune=true",
+            "-Dvenus=false",
+            "-Dplatforms=[]",
+            "-Dvtest=false",
+            "-Dtests=false",
+            "-Dvideo=false",
+            "-Ddrm-renderers=[]",
+            "-Dtracing=none",
+            "/tmp/spangpu-up003-v2-wzsa06_s/build2/build",
+            "/tmp/spangpu-up003-v2-wzsa06_s/build2/source"
+          ],
+          "cwd": "None",
+          "exit_code": 0,
+          "seconds": 9.185217142105103
+        },
+        {
+          "name": "b2-compile",
+          "argv": [
+            "meson",
+            "compile",
+            "-C",
+            "/tmp/spangpu-up003-v2-wzsa06_s/build2/build",
+            "-j",
+            "2"
+          ],
+          "cwd": "None",
+          "exit_code": 0,
+          "seconds": 53.493483781814575
+        },
+        {
+          "name": "b2-status",
+          "argv": [
+            "git",
+            "status",
+            "--porcelain"
+          ],
+          "cwd": "/tmp/spangpu-up003-v2-wzsa06_s/build2/source",
+          "exit_code": 0,
+          "seconds": 0.08539319038391113
+        },
+        {
+          "name": "b2-source-archive",
+          "argv": [
+            "git",
+            "archive",
+            "--format=tar",
+            "--output=/mnt/c/Users/sever/AppData/Local/Temp/spangpu-up003-v2-20261022/build2/source.tar",
+            "HEAD"
+          ],
+          "cwd": "/tmp/spangpu-up003-v2-wzsa06_s/build2/source",
+          "exit_code": 0,
+          "seconds": 0.3171846866607666
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "src/libvirglrenderer.so.1.11.0",
+          "size": 1613312,
+          "sha256": "b93402244a821fdb97382a152e414ca6bbb873d1a273de1d054bf3d4ed981968"
+        },
+        {
+          "path": "server/virgl_render_server",
+          "size": 1025816,
+          "sha256": "a4348161866717b1892a5d302ecd1b37193629f516e88a390bee217acd2b7eb9"
+        }
+      ],
+      "source_archive_sha256": "958cde807d0c1430dd38bd99a530724d7d976b0ec22890330e9a423b0d0bd2c9",
+      "config_sha256": "0a49e5106401384978f9808e6297787df7c179371e1c36eb7fccbbd22dc2af34",
+      "smoke": {
+        "name": "smoke-build2",
+        "argv": [
+          "/tmp/spangpu-up003-smoke-yqymnacj/smoke",
+          "/mnt/c/Users/sever/AppData/Local/Temp/spangpu-up003-v2-20261022/build2/src/libvirglrenderer.so.1.11.0"
+        ],
+        "exit_code": 0
+      }
+    }
+  ],
+  "comparison": {
+    "classification": "BIT_REPRODUCIBLE",
+    "identical_artifacts": true,
+    "artifacts": [
+      {
+        "path": "src/libvirglrenderer.so.1.11.0",
+        "size": 1613312,
+        "sha256": "b93402244a821fdb97382a152e414ca6bbb873d1a273de1d054bf3d4ed981968"
+      },
+      {
+        "path": "server/virgl_render_server",
+        "size": 1025816,
+        "sha256": "a4348161866717b1892a5d302ecd1b37193629f516e88a390bee217acd2b7eb9"
+      }
+    ],
+    "config_h_identical": true,
+    "source_archives_identical": true
+  },
+  "smoke": {
+    "result": "PASS",
+    "numeric_exit_codes": [
+      0,
+      0
+    ],
+    "harness": "raw/smoke.c",
+    "commands": "raw/smoke-commands.json",
+    "semantics": "Explicit artifact dlopen RTLD_NOW, exports, unknown-cap-set API, NO_VIRGL CPU-only init/cleanup twice; no GPU context or render-server execution",
+    "missing_artifact_negative_exit": 3
+  },
+  "runtime_dependencies": [
+    {
+      "path": "/lib/x86_64-linux-gnu/libm.so.6",
+      "resolved_path": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+      "sha256": "fce00b6f25f459cf4ae0b7fae4257909a1a8a86f9149e7c029a5d617baf1ccd0",
+      "package": "libc6",
+      "version": "2.39-0ubuntu8.9",
+      "license": "NOASSERTION",
+      "license_evidence": "licenses/libc6-copyright"
+    },
+    {
+      "path": "/lib/x86_64-linux-gnu/libepoxy.so.0",
+      "resolved_path": "/usr/lib/x86_64-linux-gnu/libepoxy.so.0.0.0",
+      "sha256": "5fc7dd1ea433bfe5f1fd9854e66246bdb44e0cbf148707121c5f4c99fe11be29",
+      "package": "libepoxy0",
+      "version": "1.5.10-1build1",
+      "license": "NOASSERTION",
+      "license_evidence": "licenses/libepoxy0-copyright"
+    },
+    {
+      "path": "/lib/x86_64-linux-gnu/libc.so.6",
+      "resolved_path": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "sha256": "3a15d66867d83762c7f2f1e37359cb8f6c5743edb369c65285cb0b1c4f7498bf",
+      "package": "libc6",
+      "version": "2.39-0ubuntu8.9",
+      "license": "NOASSERTION",
+      "license_evidence": "licenses/libc6-copyright"
+    },
+    {
+      "path": "/lib64/ld-linux-x86-64.so.2",
+      "resolved_path": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "sha256": "c20a2dc8917c755f02b94049356320fe1f62ac7d9f8994731f807d9df39302da",
+      "package": "libc6",
+      "version": "2.39-0ubuntu8.9",
+      "license": "NOASSERTION",
+      "license_evidence": "licenses/libc6-copyright"
+    }
+  ],
+  "sbom": "sbom.spdx.json",
+  "license_manifest": "license-manifest.json",
+  "license_provenance": "PARTIAL",
+  "patch_baseline": "patch-baseline.json",
+  "hardware_classification": "NO_HARDWARE_REQUIRED_FOR_THIS_SUBPROOF",
+  "hardware_required_for_this_subproof": false,
+  "limitations": [
+    "One observed WSL2 Ubuntu toolchain, not an immutable container image or independent machine",
+    "System package versions and hashes observed; future apt availability not guaranteed",
+    "License file inventory is not redistribution/linking clearance; file-level non-SPDX notices remain for legal review",
+    "No D3D/Vulkan backend loading, rendering, physical GPU, host architecture, transport, Windows driver or WAN proof",
+    "GATE-000 requires other upstreams, gate criteria and independent authority; not passed here",
+    "Binary/source archives retained in System TEMP only; immutable source commits and artifact hashes are committed, not production packages",
+    "Known first-push verification workflow debt remains separate; no merge attempted",
+    "Current policy lacks ACCEPTED->BUILDING; explicit task authorizes new material, no policy modification or prior acceptance reuse"
+  ],
+  "replay_validation": {
+    "exit_code": 0,
+    "evidence": "raw/replay-pass",
+    "two_builds_equal": true,
+    "matches_recorded_baseline": true,
+    "failed_procedure_attempt": "raw/replay-failed-layout",
+    "diagnosis": "Relative __FILE__ inputs require identical root/source and root/build layout, not absolute prefix maps alone"
+  }
+}
