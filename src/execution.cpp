@@ -13,12 +13,16 @@
 #include <string>
 #include <thread>
 #include <array>
+#include <cmath>
+#include <memory>
+#include "upload_draw_shaders.hpp"
 
 extern "C" int open_backend(void **, void **);
 extern "C" void close_backend();
 struct npt_context;
 extern "C" npt_context *open_decoder(uint32_t);
 extern "C" bool close_decoder(npt_context*);
+extern "C" int decoder_draw(npt_context*, void*);
 extern "C" int decoder_clear(npt_context*, void*, void*, int);
 
 namespace span {
@@ -200,6 +204,108 @@ Status allocate(Slot& slot) {
     return Ok;
 }
 
+Status queue_readback(Slot& selected, Texture t, Ticket& out) {
+    auto* slot = &selected;
+    rt.deadline = Clock::now()+std::chrono::seconds(10);
+    rt.dc->CopyResource(slot->stage,slot->image);
+    rt.dc->End(slot->event);
+    rt.dc->Flush();
+    rt.pending = slot;
+    out = {t,++slot->generation};
+    printf("submitted %u\n",rt.owner.epoch);
+    return Ok;
+}
+
+template<class T> struct Release {
+    void operator()(T* object) const { if (object) object->Release(); }
+};
+template<class T> using Ref = std::unique_ptr<T, Release<T>>;
+
+bool valid_vertices(const uint8_t* bytes) {
+    if (!bytes) return false;
+    for (unsigned i = 0; i < 6; ++i) {
+        const auto* p = bytes + i * 4;
+        const uint32_t bits = uint32_t(p[0]) | uint32_t(p[1]) << 8 |
+                              uint32_t(p[2]) << 16 | uint32_t(p[3]) << 24;
+        float value;
+        memcpy(&value, &bits, sizeof(value));
+        if (!std::isfinite(value) || std::abs(value) > 4.0f) return false;
+    }
+    return true;
+}
+
+Status render_uploaded(Slot& slot, bool draw, const uint8_t* vertices, const uint8_t* pixels) {
+    D3D11_TEXTURE2D_DESC desc{};
+    desc.Width = desc.Height = 64;
+    desc.ArraySize = desc.MipLevels = desc.SampleDesc.Count = 1;
+    desc.Format = DXGI_FORMAT_R8G8B8A8_UNORM;
+    desc.BindFlags = D3D11_BIND_SHADER_RESOURCE;
+    desc.Usage = D3D11_USAGE_IMMUTABLE;
+    D3D11_SUBRESOURCE_DATA init{pixels, 256, 16384};
+    ID3D11Texture2D* image_ptr{};
+    const auto image_hr = rt.dev->CreateTexture2D(&desc, &init, &image_ptr);
+    Ref<ID3D11Texture2D> image(image_ptr);
+    if (image_hr != S_OK || !image) return Allocation;
+    ID3D11ShaderResourceView* srv_ptr{};
+    const auto srv_hr = rt.dev->CreateShaderResourceView(image.get(), nullptr, &srv_ptr);
+    Ref<ID3D11ShaderResourceView> srv(srv_ptr);
+    if (srv_hr != S_OK || !srv) return Allocation;
+
+    D3D11_BUFFER_DESC buffer_desc{};
+    buffer_desc.ByteWidth = 24;
+    buffer_desc.Usage = D3D11_USAGE_IMMUTABLE;
+    buffer_desc.BindFlags = D3D11_BIND_VERTEX_BUFFER;
+    D3D11_SUBRESOURCE_DATA vertex_data{vertices, 0, 0};
+    ID3D11Buffer* buffer_ptr{};
+    const auto buffer_hr = rt.dev->CreateBuffer(&buffer_desc, &vertex_data, &buffer_ptr);
+    Ref<ID3D11Buffer> buffer(buffer_ptr);
+    if (buffer_hr != S_OK || !buffer) return Allocation;
+
+    ID3D11VertexShader* vs_ptr{};
+    const auto vs_hr = rt.dev->CreateVertexShader(upload_vertex, sizeof(upload_vertex), nullptr, &vs_ptr);
+    Ref<ID3D11VertexShader> vs(vs_ptr);
+    if (vs_hr != S_OK || !vs) return Allocation;
+    ID3D11PixelShader* ps_ptr{};
+    const auto ps_hr = rt.dev->CreatePixelShader(upload_pixel, sizeof(upload_pixel), nullptr, &ps_ptr);
+    Ref<ID3D11PixelShader> ps(ps_ptr);
+    if (ps_hr != S_OK || !ps) return Allocation;
+    const D3D11_INPUT_ELEMENT_DESC element{
+        "POSITION", 0, DXGI_FORMAT_R32G32_FLOAT, 0, 0, D3D11_INPUT_PER_VERTEX_DATA, 0
+    };
+    ID3D11InputLayout* layout_ptr{};
+    const auto layout_hr = rt.dev->CreateInputLayout(&element, 1, upload_vertex,
+                                                     sizeof(upload_vertex), &layout_ptr);
+    Ref<ID3D11InputLayout> layout(layout_ptr);
+    if (layout_hr != S_OK || !layout) return Allocation;
+    D3D11_RASTERIZER_DESC raster_desc{};
+    raster_desc.FillMode = D3D11_FILL_SOLID;
+    raster_desc.CullMode = D3D11_CULL_NONE;
+    raster_desc.DepthClipEnable = TRUE;
+    ID3D11RasterizerState* raster_ptr{};
+    const auto raster_hr = rt.dev->CreateRasterizerState(&raster_desc, &raster_ptr);
+    Ref<ID3D11RasterizerState> raster(raster_ptr);
+    if (raster_hr != S_OK || !raster) return Allocation;
+
+    if (!draw) {
+        printf("upload_draw omitted\n");
+        return Ok;
+    }
+    const D3D11_VIEWPORT viewport{0, 0, 64, 64, 0, 1};
+    const UINT stride = 8, offset = 0;
+    rt.dc->OMSetRenderTargets(1, &slot.view, nullptr);
+    rt.dc->RSSetState(raster.get());
+    rt.dc->RSSetViewports(1, &viewport);
+    rt.dc->IASetInputLayout(layout.get());
+    rt.dc->IASetPrimitiveTopology(D3D11_PRIMITIVE_TOPOLOGY_TRIANGLELIST);
+    rt.dc->IASetVertexBuffers(0, 1, &buffer_ptr, &stride, &offset);
+    rt.dc->VSSetShader(vs.get(), nullptr, 0);
+    rt.dc->PSSetShader(ps.get(), nullptr, 0);
+    rt.dc->PSSetShaderResources(0, 1, &srv_ptr);
+    const int decoded = decoder_draw(rt.ctx, rt.dc);
+    rt.dc->ClearState();
+    return decoded ? Decode : Ok;
+}
+
 Status await_copy(Slot& slot, Frame* frame) {
     auto* dc = rt.dc;
     bool withheld = false;
@@ -314,14 +420,25 @@ Status submit(Texture t, uint64_t expected, Color color, Ticket& out) {
         rt.failed = terminal = true;
         return Decode;
     }
-    rt.deadline = Clock::now()+std::chrono::seconds(10);
-    rt.dc->CopyResource(slot->stage,slot->image);
-    rt.dc->End(slot->event);
-    rt.dc->Flush();
-    rt.pending = slot;
-    out = {t,++slot->generation};
-    printf("submitted %u\n",rt.owner.epoch);
-    return Ok;
+    return queue_readback(*slot, t, out);
+}
+
+Status upload_draw(Texture t, uint64_t expected, bool draw, const uint8_t* vertices,
+                   const uint8_t* pixels, Ticket& out) {
+    std::lock_guard lock(serial);
+    Slot* slot;
+    auto status = lookup(t, slot);
+    if (status != Ok) return status;
+    if (rt.failed) return Failed;
+    if (rt.pending) return Busy;
+    if (expected != slot->generation) return StaleGeneration;
+    if (expected == UINT64_MAX) return Limit;
+    if (!pixels || !valid_vertices(vertices)) return Invalid;
+    status = render_uploaded(*slot, draw, vertices, pixels);
+    if (rt.dev->GetDeviceRemovedReason() != S_OK) status = Lost;
+    if (status == Decode || status == Lost) rt.failed = terminal = true;
+    if (status != Ok) return status;
+    return queue_readback(*slot, t, out);
 }
 
 Status read(Ticket ticket, Frame& out) { return finish(ticket,&out); }

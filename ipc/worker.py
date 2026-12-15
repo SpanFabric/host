@@ -7,7 +7,7 @@ import sys
 import time
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]/"platform/local"))
-from envelope import CAPS, IMAGE, require, response, unpack_request
+from envelope import CAPS, IMAGE, UPLOAD_DRAW, require, response, unpack_request
 from sg_pipe import receive, send
 
 U, Q, B = c.c_uint32, c.c_uint64, c.c_uint8
@@ -20,6 +20,7 @@ class Backend:
         self.lib.sg_open.argtypes = [c.c_char_p, P(Q), P(U)]
         self.lib.sg_create.argtypes = [Q, U, U, U, U]
         self.lib.sg_submit.argtypes = [Q, U, U, Q, B, P(Q)]
+        self.lib.sg_upload_draw.argtypes = [Q, U, U, Q, U, U, U, U, B, P(B), P(B), P(Q)]
         self.lib.sg_read.argtypes = [Q, U, U, Q, P(B)]
         self.lib.sg_cancel.argtypes = [Q, U, U, Q]
         self.lib.sg_release.argtypes = [Q, U, U]
@@ -42,9 +43,15 @@ class Backend:
         require(self.session, "open required")
         if name == "cancel":
             require(self.caps & 8, "cancel not negotiated")
-        if name == "submit":
+        if name in ("submit", "upload_draw"):
             generation = Q()
-            status = self.lib.sg_submit(*args, generation)
+            if name == "upload_draw":
+                require(self.caps & UPLOAD_DRAW, "upload_draw not negotiated")
+                vertices = (B*24).from_buffer_copy(args[-2])
+                pixels = (B*16384).from_buffer_copy(args[-1])
+                status = self.lib.sg_upload_draw(*args[:-2], vertices, pixels, generation)
+            else:
+                status = self.lib.sg_submit(*args, generation)
             if status:
                 return status, ()
             self.pending = (*args[:3], generation.value)

@@ -16,8 +16,8 @@ sources = [here.parent/"src"/"execution.cpp", here.parent/"src"/"neptune.c"]
 objects = []
 for build, needle, compiler, source, expected in zip(
         ["sdk-build", "rbuild"], ["d3d11_main.cpp", "npt_context.c"], ["g++","gcc"], sources,
-        ["08fb7be174c07ef17dc333a86f0fe057043a1349ac0cc0777b3ef47b4d0655ae",
-         "ffb0b415c546fe2cd8e00f5e26f9013259cd3f9fcfc95789b32ac94ea4908d37"], strict=True):
+        ["839650d20b179e5881c5952f7b5e64fc9eaba8feef5eea7a16cda4b2c43dc7f0",
+         "15f5ab9583f3a617b9ffa14af8a12c2462344bfcc0fcb1d4c232cbc56b24983b"], strict=True):
     obj = out/(source.stem+".o")
     compile_object(base, build, needle, compiler, source, obj)
     if proof.file_hash(obj) != expected:
@@ -28,6 +28,6 @@ subprocess.run(["g++","-std=c++17","-Wall","-Wextra","-Werror","-O2","-fPIC",
                 "-c",here/"native.cpp","-o",bridge], check=True)
 library = out/"host.so"
 link(base, library, ["-shared","-Wl,-z,defs",bridge,*objects])
-if proof.file_hash(library) != "0642b46dd5fc8956024c63511c3aeef32839592e8bcc85999941802f383acc84":
+if proof.file_hash(library) != "6d83b4fcc17f62c67dd36a038046572c0df6fd3216de6e80c4780d5048a1f6bb":
     raise ValueError("unreviewed IPC build")
 print(proof.file_hash(library), library)
