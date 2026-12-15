@@ -27,6 +27,9 @@ enum Status : int {
 Status open(Profile profile, const char* uuid, Session& out);
 Status create(Session session, uint32_t next_id, uint64_t width, uint64_t height, Texture& out);
 Status submit(Texture texture, uint64_t expected_generation, Color color, Ticket& out);
+// Fixed 64x64 packed RGBA8 and three little-endian float2 vertices.
+Status upload_draw(Texture texture, uint64_t expected_generation, bool draw,
+                   const uint8_t* vertices, const uint8_t* rgba, Ticket& out);
 Status read(Ticket ticket, Frame& out);
 Status cancel(Ticket ticket);
 Status release(Texture texture);

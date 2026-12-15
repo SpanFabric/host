@@ -1,0 +1,24 @@
+{
+  "requirement": "v0.4 follow-on: client-generated texture and vertex bytes, 64x64 RGBA8 full image oracle on actual backend, omitted Draw control and changed input. Existing SGIP software profile stays interoperable.",
+  "coverage": [
+    "HOST-002",
+    "MEM-002",
+    "MEM-007",
+    "VRAM-007",
+    "PROTO-007",
+    "PROTO-008",
+    "PROTO-013",
+    "TD-006 remains open"
+  ],
+  "global_impact": "Client envelope and conversation state, worker input admission, host C ABI, shared execution serialization, pinned Neptune decoder, DXVK, Vulkan queue and existing completion, release and recovery. No persistent state, user texture references, remote transport or Windows presentation change.",
+  "boundary": "One bounded atomic upload-and-draw submission, capability bit and new opcode. Client sends one packed texture and three vertices. Host validates fixed format, row pitch, extents, finite bounded floats and live texture generation before vendor calls. Texture data owned through synchronous creation. No partial commit for truncated frame. Every response binds the full request. Geometry and pixel data are client-produced, shaders are fixed repo artifacts. Upload alone does not publish target pixels.",
+  "failure": "No auto replay. Exact sequence and ticket, one global pending submission under existing lock. Stage resource creation before context mutation. Retire on uncertain draw or device loss, drain on read/cancel, disallow stale sessions after restart. Balance all refs and clear pipeline bindings.",
+  "missing": "Generated Draw is available in pinned Neptune. Verify it actually reaches DXVK, raster covers all pixel centers, Pixel Shader Load roundtrips bytes, and fxc DXBC artifact is reproducible. Compare omit with blue sentinel and altered images. Exact-pin binaries and tests remain required.",
+  "future": "Keep SGIP 1.0 existing operations and limits, reserve extension cap; no new renderer, durable revision model or WAN per-draw policy. Hardware, Steam and WDDM require separate runs.",
+  "worktree": {
+    "purpose": "independent upload/draw Builder slice",
+    "owner": "Builder",
+    "base": "a0396522e5dde573d7812c94f4113c68c02cf608",
+    "retire": "after separate Owner disposition via git worktree lifecycle"
+  }
+}

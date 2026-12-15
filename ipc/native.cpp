@@ -23,6 +23,16 @@ int sg_submit(uint64_t n,uint32_t e,uint32_t id,uint64_t g,uint8_t c,uint64_t* n
     if (rc==Ok) *next=t.generation;
     return rc;
 }
+int sg_upload_draw(uint64_t n, uint32_t e, uint32_t id, uint64_t g,
+                   uint32_t width, uint32_t height, uint32_t format, uint32_t pitch,
+                   uint8_t draw, const uint8_t* vertices, const uint8_t* pixels, uint64_t* next) {
+    if (width != 64 || height != 64 || format != 1 || pitch != 256 || draw > 1)
+        return Invalid;
+    Ticket ticket{};
+    auto rc = upload_draw({{n,e},id}, g, draw != 0, vertices, pixels, ticket);
+    if (rc == Ok) *next = ticket.generation;
+    return rc;
+}
 int sg_read(uint64_t n,uint32_t e,uint32_t id,uint64_t g,uint8_t* pixels) {
     Frame f{};
     auto rc=span::read({{{n,e},id},g},f);

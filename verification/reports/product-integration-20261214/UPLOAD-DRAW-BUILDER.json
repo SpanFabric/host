@@ -1,0 +1,43 @@
+{
+  "id": "BUILDER-UPLOAD-DRAW-20261215-HOST",
+  "type": "BUILDER_REPORT",
+  "role": "BUILDER",
+  "producer": "BUILDER",
+  "authority": "MANUAL_AUTHORITY",
+  "active": true,
+  "verdict": "BUILDER_GREEN",
+  "commit_sha": "7c9800d2a26e7667d979075fe84c66450bda41c5",
+  "review_subject_digest": "f1bba9b1c9b505687ab79aaaedb123fb3cbfc5228e0cbcc9bbf6cfae5510154c",
+  "created_at": "2026-12-15T10:54:34.471378+00:00",
+  "report_path": "verification/reports/product-integration-20261214/UPLOAD-DRAW-BUILDER.json",
+  "tree_sha": "ad19cec8a07adb4d440932c8f6b5eff62f07f506",
+  "subjects": {
+    "platform": "21e84b95ca5ca876ef529dbebfd8f1dc7968f90e",
+    "host": "7c9800d2a26e7667d979075fe84c66450bda41c5"
+  },
+  "digests": {
+    "platform": "f8733ed2bb64629ff4364c9811933d8ac48d468ff807b04e1fe1056c59a5f3c6",
+    "host": "f1bba9b1c9b505687ab79aaaedb123fb3cbfc5228e0cbcc9bbf6cfae5510154c"
+  },
+  "scope": "Local llvmpipe 64x64 RGBA8 upload and decoded Neptune Draw with existing SGIP completion.",
+  "builder_tests": {
+    "fresh pinned build": "PASS, proof/local/lifecycle exact",
+    "upload draw": "6/6 PASS 26.771s",
+    "legacy IPC": "14/14 PASS 37.623s",
+    "Neptune core": "10 software cases and green/red/lifecycle PASS",
+    "host oracles": "13/13 PASS"
+  },
+  "assumption_challenge": "Expected failure on pre-fix request silently zero-padding or truncating input. Final rejects 6 short/long vectors before formatting. Positive control proves client bytes and omission prove actual draw. A concurrent pair yields one accepted mutation and Busy for the other. Pinned native and bridge artifacts matched fresh build.",
+  "archive": "host/verification/reports/product-integration-20261214/UPLOAD-DRAW-BUILDER-RAW-20261215.zip",
+  "archive_sha256": "0c90395c731ec2f4dea5c09d1038d94d0b0ad1f0e686e7ca821202435cb2550b",
+  "requirements": [
+    "HOST-002",
+    "MEM-002",
+    "MEM-007",
+    "VRAM-007",
+    "PROTO-007",
+    "PROTO-008",
+    "PROTO-013"
+  ],
+  "limits": "Experimental local software profile. Production WDDM/Steam/WAN/hardware/VRAM semantics remain open. No phase or TD-006 closure."
+}

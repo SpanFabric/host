@@ -13,7 +13,7 @@ import run_neptune_gpu_proof as proof
 UUID = "6d65736132352e322e382d3075627500"
 DEVICE = bytes.fromhex(UUID)
 ICD = Path("/usr/share/vulkan/icd.d/lvp_icd.json")
-LOCK = "0642b46dd5fc8956024c63511c3aeef32839592e8bcc85999941802f383acc84"
+LOCK = "6d83b4fcc17f62c67dd36a038046572c0df6fd3216de6e80c4780d5048a1f6bb"
 
 
 def launch(base, library, folder):

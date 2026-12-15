@@ -45,6 +45,34 @@ bool close_decoder(struct npt_context *ctx)
    return empty;
 }
 
+struct draw_packet {
+   struct npt_command_header header;
+   uint32_t count;
+   uint32_t start;
+};
+_Static_assert(sizeof(struct draw_packet) == 32, "Unexpected Neptune Draw layout");
+
+int decoder_draw(struct npt_context *ctx, void *immediate)
+{
+   if (ctx->object_table->entries) return 21;
+   const uint64_t dc = ((uint64_t)ctx->ctx_id << 32) | 1;
+   const struct draw_packet packet = {
+      .header = {
+         .cmd_type = NPT_CMD_TYPE(255, NPT_IFACE_ID_ID3D11DeviceContext,
+                     NPT_METHOD_ID3D11DeviceContext_Draw),
+         .object_id = dc, .cmd_size = sizeof(packet)
+      },
+      .count = 3, .start = 0
+   };
+   npt_context_register_object(ctx, dc, immediate, NPT_OBJECT_TYPE_ID3D11DEVICECONTEXT);
+   bool ok = npt_context_lookup_object(ctx, NULL, dc, NPT_OBJECT_TYPE_ID3D11DEVICECONTEXT) == immediate &&
+             npt_context_submit_cmd(ctx, &packet, sizeof(packet));
+   npt_context_unregister_object(ctx, dc);
+   ok = ok && !ctx->object_table->entries;
+   printf("decoder_draw %d\n", ok);
+   return ok ? 0 : 21;
+}
+
 int decoder_clear(struct npt_context *ctx, void *immediate, void *target, int red)
 {
    const uint32_t epoch = ctx->ctx_id;
