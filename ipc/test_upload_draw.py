@@ -40,6 +40,12 @@ class Draw(unittest.TestCase):
     def call_upload(self, c, tex, generation, draw=1, seed=3, vertices=VERTICES):
         return c.call("upload_draw", *tex, generation, *IMAGE, draw, vertices, pattern(seed))
 
+    def test_reject_padded_or_truncated_payload(self):
+        for vertices, pixels in [(bytes(n), pattern(3)) for n in (0, 23, 25)] + [
+                (VERTICES, bytes(n)) for n in (0, 16383, 16385)]:
+            with self.assertRaises(ProtocolError):
+                request("upload_draw", 1, (1, 1, 1, 0, *IMAGE, 1, vertices, pixels))
+
     def test_version_skew(self):
         check_result("open", (31, 7, DEVICE), 0, (1, 1, 15))
         with self.assertRaises(ProtocolError):
