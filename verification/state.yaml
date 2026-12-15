@@ -3,12 +3,12 @@
   "bridge_version": "manual-verification-bridge-v1",
   "repository": "host",
   "authority_mode": "MANUAL_AUTHORITY",
-  "status": "MERGED",
-  "previous_status": "ACCEPTED",
+  "status": "POST_MERGE_VERIFIED",
+  "previous_status": "MERGED",
   "transition": {
-    "from": "ACCEPTED",
-    "to": "MERGED",
-    "authority": "MERGE_HOSTING_GATE"
+    "from": "MERGED",
+    "to": "POST_MERGE_VERIFIED",
+    "authority": "POST_MERGE_WORKFLOW"
   },
   "risk": {
     "class": "R3",
@@ -449,6 +449,20 @@
       "verdict": "MERGED",
       "active": true,
       "report_path": "verification/reports/product-integration-20261214/UPLOAD-DRAW-MERGED.json"
+    },
+    {
+      "id": "POST_MERGE_VERIFIED-UPLOAD-DRAW-HOST",
+      "type": "POST_MERGE_VERIFICATION",
+      "producer": "POST_MERGE_WORKFLOW",
+      "role": "POST_MERGE_WORKFLOW",
+      "authority": "MANUAL_AUTHORITY",
+      "commit_sha": "4f82a4585d9c896bb915b3b30f167e4d1483e047",
+      "merge_commit_sha": "4f82a4585d9c896bb915b3b30f167e4d1483e047",
+      "review_subject_digest": "f1bba9b1c9b505687ab79aaaedb123fb3cbfc5228e0cbcc9bbf6cfae5510154c",
+      "created_at": "2026-12-15T14:37:36.268317+00:00",
+      "verdict": "PASS",
+      "active": true,
+      "report_path": "verification/reports/product-integration-20261214/UPLOAD-DRAW-POST-MERGE-VERIFICATION.json"
     }
   ],
   "remediation_inputs": [
