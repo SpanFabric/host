@@ -1,0 +1,17 @@
+{
+  "cmd": [
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests/verification",
+    "-p",
+    "test_lifecycle_history.py",
+    "-k",
+    "verified_merge",
+    "-v"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "test_new_work_after_verified_merge (test_lifecycle_history.LifecycleHistoryTests.test_new_work_after_verified_merge) ... FAIL\r\ntest_verified_merge_cannot_jump_to_review (test_lifecycle_history.LifecycleHistoryTests.test_verified_merge_cannot_jump_to_review) ... ok\r\n\r\n======================================================================\r\nFAIL: test_new_work_after_verified_merge (test_lifecycle_history.LifecycleHistoryTests.test_new_work_after_verified_merge)\r\n----------------------------------------------------------------------\r\nTraceback (most recent call last):\r\n  File \"C:\\Users\\sever\\.codex\\worktrees\\sg-product-20261214\\host\\tests\\verification\\test_lifecycle_history.py\", line 183, in test_new_work_after_verified_merge\r\n    self.check(True,trusted=True)\r\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\sever\\.codex\\worktrees\\sg-product-20261214\\host\\tests\\verification\\test_lifecycle_history.py\", line 65, in check\r\n    self.assertEqual(0 if valid else 2,result.returncode,result.stdout+result.stderr)\r\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError: 0 != 2 : VERIFICATION_STATE_INVALID: Lifecycle history: unauthorized durable transition at 698b7f3e837df20cd3d073ff4de947d882fe024d: {'from': 'POST_MERGE_VERIFIED', 'to': 'BUILDING', 'authority': 'BUILDER'}\r\n\r\n\r\n----------------------------------------------------------------------\r\nRan 2 tests in 48.317s\r\n\r\nFAILED (failures=1)\r\n"
+}

@@ -1,0 +1,4096 @@
+{
+  "upstream_commit": "111a6d89a466f35dad9ed5fd05623aa9edc1db6d",
+  "files": [
+    {
+      "path": ".dir-locals.el",
+      "sha256": "4b0dc9feabd6d99976761757c37ec045d138e13905e8829051101b8d8cc90e95",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".editorconfig",
+      "sha256": "93099b843e12671c2c007bed7a48cd8f3d24e141e1f50a56e82c96bd6bacaeca",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "ef8a1af1847c80dc4ac41ea50ada2a9a0b41db1a599d6339dfd42c978c08fe58",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci.yml",
+      "sha256": "8f2c347d26ddc4ffb774d1f48fa686fd7055b6204be8fa6eee32e2b9b3fdc6bf",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/container/debian/x86_64_test.sh",
+      "sha256": "aff35ac57dd7bdacd1ef95f1905da3be2d4c8fe890ae358a121d16e5d55e76e9",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/host/deqp-piglit-virgl-gl.toml",
+      "sha256": "2825582860cb0cad1def222c5190342d04f17e41e17a1de1bde72e0ee5684749",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/host/deqp-piglit-virgl-gles.toml",
+      "sha256": "2825582860cb0cad1def222c5190342d04f17e41e17a1de1bde72e0ee5684749",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/host/deqp-virgl-gl.toml",
+      "sha256": "8741a8f80a89f0d9ec502855997c011d71c69bca4245be7442fd4357f17cbb20",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/host/deqp-virgl-gles.toml",
+      "sha256": "c3093f0634164d18ab31902f6af0ef3e247b591b02f365e2af20faa4a2541a32",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/host/virgl-gl-fails.txt",
+      "sha256": "8b3209f6f41263155ba61c1a7ea615e257fcf75429c0450b6c2dc685eea47f71",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/host/virgl-gl-flakes.txt",
+      "sha256": "b7c754a7765bff0cbff7c38bb32c35b473a4892a0a612322707bf532831be6f0",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/host/virgl-gl-skips.txt",
+      "sha256": "7dd031477dab58bcc56c7e78b570ea58fc82027abd4fa893f4d0f362d52a87fa",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/host/virgl-gles-fails.txt",
+      "sha256": "bf54cd0b39f2f67ff93b3d8a6a17cf02c524139d591a34fb89486dcd9ee85803",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/host/virgl-gles-flakes.txt",
+      "sha256": "b7563120385b9d4d4551fbf52c1706db9806d78b3e2217138defcf37f278ef15",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/host/virgl-gles-skips.txt",
+      "sha256": "44c9f8ad3a0e317f52fd81c88bdc4c8ad2c1de37bc7b1b3665e7218030e8a4a4",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/deqp-piglit-virgl-gl.toml",
+      "sha256": "2825582860cb0cad1def222c5190342d04f17e41e17a1de1bde72e0ee5684749",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/deqp-piglit-virgl-gles.toml",
+      "sha256": "2825582860cb0cad1def222c5190342d04f17e41e17a1de1bde72e0ee5684749",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/deqp-venus.toml",
+      "sha256": "5e95c1c9f56ac203e333e3916cd492533a8ff6da6558e25792a4209ea1362374",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/deqp-virgl-gl.toml",
+      "sha256": "3a8bbdf43315e163d2d97aee7f145b3a94eb118d094ab2bd2283b9ee79c8138a",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/deqp-virgl-gles.toml",
+      "sha256": "3a8bbdf43315e163d2d97aee7f145b3a94eb118d094ab2bd2283b9ee79c8138a",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/traces-virgl.yml",
+      "sha256": "d5594b411082deede1154e3174183364b5d144a5d230465c70e58f84bc64db1e",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/venus-fails.txt",
+      "sha256": "5c8dfe8ed9ced1bdc1556f47ccf267efd0a2890573e16b324a1c3390d555f986",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/venus-flakes.txt",
+      "sha256": "3397996efe18b2f79ae9b1bcaa48e2a56c53a81407deae8aa6512d5e189357ce",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/venus-skips.txt",
+      "sha256": "2782b1774f9d042749df1ab6db0aa15db7e2cef15be1c1886dae9609096937cd",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/virgl-gl-fails.txt",
+      "sha256": "66e1bf9665ca4f90c2d1b1b2b2f4713408862d80eb9a89ec7a259e658ada20c3",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/virgl-gl-flakes.txt",
+      "sha256": "0f5a2f5c89cea58efe9213b0f46cce3a264f1e83c5e406f31d539c5297d06b60",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/virgl-gl-skips.txt",
+      "sha256": "d1bb4f9dbd40c7e5e5ded6e6c24b82eff3e33c4629312b1b4227610d33731499",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/virgl-gles-fails.txt",
+      "sha256": "681e7c6ed33c9d3b7e992042e9458bd7dc3fd29d89569a586503550dd1631f60",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/virgl-gles-flakes.txt",
+      "sha256": "9a2596c636b2201bcf5fadccadff58af85835fae472106d35e49dcf22d2f13a9",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/expectations/virt/virgl-gles-skips.txt",
+      "sha256": "45348abce26993bccc302753e0dc139bc74590d3187bd8971e9919ef01cd127d",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/meson/build.sh",
+      "sha256": "7eaf9cf6631887ab088c792e369e1593f01d34d6c05462bc33bd83bb7bcbebfe",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/meson/time-strace.sh",
+      "sha256": "2a1378cc7ca46e5f5291ddca2073113a0fb73085a37aac3d37890caa14c31959",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/meson/time.sh",
+      "sha256": "538e3bdd5aca7699a413fbfdd255439c91c6758e95994f952e03f98ee53a2099",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": ".gitlab-ci/x86_64-w64-mingw32",
+      "sha256": "dafb0c4d927993ff2bf6b45aa00812a2437ad36459972563d209776a034f3c1f",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "COPYING",
+      "sha256": "3b32caf16e2402c2aff2b716858713f3e1feded85c25e71bf829816ee5009402",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "README.rst",
+      "sha256": "edf7b0dced94a72b4befbb71792c296bdf4d1d8af270aded614bbaee18aa8507",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "config.h.meson",
+      "sha256": "22659d09084bb08562f3642f2506af25aae15165407b76839a9529151cd31c8c",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "containers/Dockerfile.rhel8",
+      "sha256": "941ca6fc099269b814d4eb74a92209c393735cfe0e7d0f03a48616e489c000b4",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "containers/Dockerfile.rhel9",
+      "sha256": "85c42b12ffeefafb1e09b97e6e2739b616c0e69ff2cca28f1e1440aa87df4bfe",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "containers/Dockerfile.ubuntu",
+      "sha256": "ecda4c32b26eac9d50fea84e43491e599f8bacbff544fd85ab7a6ac243f54d04",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "containers/podman.md",
+      "sha256": "3d7d37c0ebf9309a45d7285674b35f12991fd3b9b58297ef97100f2a881ae651",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "containers/run-container.sh",
+      "sha256": "7b9156a38af8b095b96e3e9a1029368fb3ffe33721ae1bbd59e243929d609fcf",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "docs/ASAN-notes.txt",
+      "sha256": "730afbc7e5d787eaf7eb15754fcc7cbe7b69a0cd281800f384bef188ac99fcd4",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "docs/CI-notes.txt",
+      "sha256": "a47cb5c0ea459eefd0309e82af09ed0609457c5d996d47f53e9bfc7eaeaa53be",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "docs/GL-status.txt",
+      "sha256": "ecae28bc994906dc5a9c2b38bdd25c2f0a3d7afcae7f505645d2f31774d94761",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "docs/piglit-notes.txt",
+      "sha256": "37662b39485ae8b3a98b1f506d78a08b9da4b665f3bca5b54268d2382dafb2d0",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "docs/release.txt",
+      "sha256": "1dca87f20732cb0e1af00ed4edb02386185239f216ae226674d6d1296a092195",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "meson.build",
+      "sha256": "08a4f18ac3303caec7c74f31fcf4e47f97333283bc4401abfe8f42357740ae74",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "meson_options.txt",
+      "sha256": "45048a8ab729e35faf6befddfebce7e5b7d25174c7dfb2685f565cbd844d5c33",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "perf-testing/Docker/Dockerfile",
+      "sha256": "71c378f0ec44a470aa12babdd89228c540526afbad0c4e6f7f6855cf1d61c2db",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "perf-testing/Docker/Dockerfile.vtest",
+      "sha256": "59a29f26a271d438ed572b666f2ac4fe7f7cfe849db6a96e337bb79f83c4bdab",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "perf-testing/Docker/init.sh",
+      "sha256": "a54a7a8ea2b9d885d47c6bd0f8107c112bdcff6b765274b6fc46c344a0b42edd",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "perf-testing/Docker/merge_traces.py",
+      "sha256": "35759b1b0a1434a2f3b91fe1c4f4f2b28744f68ccceb84d3caac906d04b66611",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "perf-testing/Docker/perfetto-guest.cfg",
+      "sha256": "765d3f4659079bff6605529330bb986e071c7e4ee3191e4508619fee2b5fb0c1",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "perf-testing/Docker/perfetto-host.cfg",
+      "sha256": "11c1550f077bf06dbc1c6978074857424a9c9f9640117118a55ac4a7b97d0821",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "perf-testing/Docker/perfetto-vtest.cfg",
+      "sha256": "f9aed877f49356ea4f169dc6e00e3670126acde1bb9f83d150de4a9c703b3a35",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "perf-testing/Docker/run.sh",
+      "sha256": "a618cf7d90d230f2a0be72b0a06ed5c46b701a50ef8a702ee31334e023e755d2",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "perf-testing/Docker/run_perfetto_ui.sh",
+      "sha256": "80a76e9ca99810a0d767f4451ae92a77a08c813aea44dfc7915f6d439938efc4",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "perf-testing/Docker/run_traces.sh",
+      "sha256": "3f4f359c3e9b63ca88c23e6e973bae2a729f5a27f18458bc68fc46c9fc7234b5",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "perf-testing/Docker/x86_64.config",
+      "sha256": "7609a039cf857d77c6a10c5e64a9253ee450fe4b0fdee14d9d13450593d340b7",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "perf-testing/README.md",
+      "sha256": "b4a139e74cfb90e331e314c1ec9382da1115df4aa5f0e176f197edda2d520cb6",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "perf-testing/build-dockerimage.sh",
+      "sha256": "0201da3ce2015269974b0e897fb491b6b6097e24f8fb0c9a3084374e4950193f",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "perf-testing/perfetto-ui.sh",
+      "sha256": "85585ebc841f1e077dc55a958dc2c87561f0cb5169a942bc825e5375c7017df6",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "perf-testing/run-trace-in-container.sh",
+      "sha256": "a6b10f33accaa50b7ef0e843002653f14bfff170d234db67a62694912ad26292",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/main.c",
+      "sha256": "f18678353b6f6253af0e8730a1b707cae4904c514b35907b3d03274cf54e2ef0",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/meson.build",
+      "sha256": "65d4b9a55f32a5bf4eb66fc0dd0146ad7e485e19a73691f5be18d8d5f78e6dd0",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_client.c",
+      "sha256": "6519029505f9a27e554eb80100b688afab2ccb62de6bbb6d2cd8978e55b6eec8",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_client.h",
+      "sha256": "be92c950174d65885f435f60fce701ccf100e965a221f9f42c727876ffd3fe92",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_common.c",
+      "sha256": "8375c7355af3933ff3321e3266795314886f6756de773164daeeae6665d977fe",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_common.h",
+      "sha256": "7619af13a925b123ea5fa5d3e5b0fe9a6f604fe6a91c5716f5e1a043d8ed14c6",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_context.c",
+      "sha256": "952e9c72be5dc4196cad406c0991f807bb356ad0d0d7225320e5b2468ab9d6fe",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_context.h",
+      "sha256": "51b6058c229cd95de0e4c44d8e9a18591881934941e1d3228f90e60d8b96f3e2",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_protocol.h",
+      "sha256": "14e47c2e045b3a7f539cdb9dab04802a49925e38255dd8ce7c1e6211cde799a0",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_server.c",
+      "sha256": "e19d9a9f7deddc761868cdddc30a70ed553e1b5b46a8b3dbbb696873a3d97964",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_server.h",
+      "sha256": "4c04e6af4f136237fd77eb86875694b20dc1cddf75a88605c28d8ae97ba69e76",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_socket.c",
+      "sha256": "6a2b1a54397c2b6fd55d3db306bdb448a94242ad0c09ed01258640580c6a848f",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_socket.h",
+      "sha256": "9873b76392b22d27cbc95c1b2f1010ee16fdd6eef570e50209fd15ae88f32aba",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_state.c",
+      "sha256": "29b3e8e91f10a251f3698a492d5d1bd470dc41bee1b23a593696308989cebdb7",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_state.h",
+      "sha256": "73556544cecaa97047d2a2f653506d9ebb67a435a8da33378ec76b3fa8c7ae68",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_worker.c",
+      "sha256": "5927a9282091c3bdb1508b558688a1009a595f33e0f262781db459ec8860c6a1",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "server/render_worker.h",
+      "sha256": "8452d9704c83e3b760805712e719ea73c87f769c25f19fa9b055f72bced61b92",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/.clang-format",
+      "sha256": "8b04df68f1459fc150d731a10d433784dbf4f2086394d751f84674ae4c4ba170",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "src/drm/amdgpu/amdgpu_renderer.c",
+      "sha256": "393890699f2ccb14350987c56e949441c541a909e2894866fdb0bf88e61b6148",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/amdgpu/amdgpu_renderer.h",
+      "sha256": "085210ec9581ea618b76235e6a46efbf5d12a55eb22fe82feda1ef7d0f583ed9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/amdgpu/amdgpu_virtio_proto.h",
+      "sha256": "6c5669a7aa3c69f79d6f6974e50a6c871cd1ec0e5f3a42beac2ab6bc193c1eaa",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "src/drm/asahi/asahi_proto.h",
+      "sha256": "7e97102f50642372a3ef9c783a66028ef7065b8381b813f9e0670e79b4af5ab3",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/asahi/asahi_renderer.c",
+      "sha256": "f04a44de646b780e73414eec2d7ffc024b021f9aeb0ee77cf93f7876381ec083",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/asahi/asahi_renderer.h",
+      "sha256": "bbd90fa03edc95e14ea8dd25f46167cadc0904e7bc964d457fd9d30f68272a89",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm-uapi/README",
+      "sha256": "dc9d6c080e1d85df8d0eab31a63f7434cf08261ee86fb30339aebf8a9e606e50",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "src/drm/drm-uapi/amdgpu_drm.h",
+      "sha256": "429ff99e3c3c0e728181e02a3c9e6de2a92ffa573ea5b9a1a450d6f486a460bd",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm-uapi/asahi_drm.h",
+      "sha256": "69fe416b7294dfec4794217bd11379effd53caff4e86010bb803f1b34bdf5e89",
+      "spdx_observations": [
+        "MIT */"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm-uapi/drm.h",
+      "sha256": "e97d535df3d33844a7c66578cb5adb501c57d17fb5ba55395309d1f275432060",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm-uapi/drm_mode.h",
+      "sha256": "3a5bad960e64a6374e046450dcb637145f4127950659a6429561d9d8faf4d14b",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm-uapi/i915_drm.h",
+      "sha256": "318982ea3189b54886d3f67de0c07742cd39297c3c1d0497f0a40f446b5f4aa4",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm-uapi/msm_drm.h",
+      "sha256": "828f9f92394e4c2a5b44aca5560cfeaf7ffc09a43b5ee054f9ee3dc5121b0240",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm-uapi/panfrost_drm.h",
+      "sha256": "2f467e97923f18769173d695d744d8587ce52d7c08073771233d9b4b08ac27e6",
+      "spdx_observations": [
+        "MIT */"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm-uapi/virtgpu_drm.h",
+      "sha256": "f5133590f44df9ec29cb465f0c81bedd60371488489048973a665e328dd361c9",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm_context.c",
+      "sha256": "a05ae302878bc63c3b09c95e15e56b4c393615275ccce94a2f10a4b3db7390cb",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm_context.h",
+      "sha256": "d42d4ecdb04282f7aa42d76d00ce97cd1f519c5d539fe958c455970d065564af",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm_fence.c",
+      "sha256": "3494ce0a6084b7f2c389987f513a43892fffbfceabef4ccee9dc7a1fe5144494",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm_fence.h",
+      "sha256": "66b88678eb710c52b78577fa5fe9e3e0cf3dc40f27fbe38604a06f7dd4731d46",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm_renderer.c",
+      "sha256": "e441964a177014d8d8dedbf4000b5dcbd1876ecf65f5903f2f15e9f655360c3c",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm_renderer.h",
+      "sha256": "b5a09b1a9b5bbd48ba673b92f454b6a9c6c4612307a0672256090f380d5683c7",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm_util.c",
+      "sha256": "13989205f75de88eceb1ad7b8198babe34c249c55ef1e340e687a80e52e7c811",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/drm_util.h",
+      "sha256": "347751b91541a16bf0f3a8e207f51f9554644cccc0ecfc2fabe2623a059b4cfc",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/i915/i915_ccmd.c",
+      "sha256": "e1a63088296a6c8d1b7532e289f92b84fb643dad03194098ee73a98b90279fed",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/i915/i915_ccmd.h",
+      "sha256": "cfa90e568b772c8582b9d4e1fc653797f4dbc8f9b59c84a33083d0f02b06f497",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/i915/i915_object.c",
+      "sha256": "3b713f6d163c905d35d5376b0bb3a8f03bd335eacf214866ff8dfccf3693bbfa",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/i915/i915_object.h",
+      "sha256": "25454a482d4620fd141627430018047d281ae994373e8c7ed92d6886ef7d8177",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/i915/i915_proto.h",
+      "sha256": "e9e85b1682ccc5ca6a9a187d0dfb69f3d70fe3b9632393b716dc5c15bb9660f9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/i915/i915_renderer.c",
+      "sha256": "8a721baff7bcdd99a52cf252e8ec9b54cfe410905ba7fb982cd6bb40a19db918",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/i915/i915_renderer.h",
+      "sha256": "a7a6d46acac04828ce0f546b5e8598bd0c352c192defc96a8fb15d597eafd0ce",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/i915/i915_resource.c",
+      "sha256": "be2cb90ac9367a604853470fa6b08a0cdf5dbcf854748b29f880b191874fab22",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/i915/i915_resource.h",
+      "sha256": "36a301b5f5d04a6cb5581a09330d5dbb4dac9cab19ad7925b72d2960686dd3e0",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/linux/overflow.h",
+      "sha256": "eeaba1526e8c03b52d2281b3e166dec966115e06c9a189a07540561f9223279a",
+      "spdx_observations": [
+        "GPL-2.0 OR MIT */"
+      ],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "src/drm/msm/msm_proto.h",
+      "sha256": "130e1916c448fe2152af87920717506b7e18150ecddfba64d91da716a4dcf16c",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/msm/msm_renderer.c",
+      "sha256": "5df9396cd766753a15851c8c6249a356d2441841e9ed0e50071d9bf092887005",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/msm/msm_renderer.h",
+      "sha256": "9c82a07db9ec5129e2665b60c1180611d86f7e05b204c3c13b9e0904e23235f3",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/panfrost/panfrost_ccmd.c",
+      "sha256": "cbe5773697af497f6247d16c87132b6b9b1360324ac4fcccf11223803b88f738",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/panfrost/panfrost_ccmd.h",
+      "sha256": "757b34c94ec011988e43f244413290bccc31f16b3b778498006a8980a4255965",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/panfrost/panfrost_object.c",
+      "sha256": "b8eb70cf0b6653783d71a4245f1ac44c3a36f7e374442d8a7bd590a317a8504b",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/panfrost/panfrost_object.h",
+      "sha256": "74ce7e2a497b336e90cc0250200d24376e83aa2e4472cac5035d5dedca134219",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/panfrost/panfrost_proto.h",
+      "sha256": "c9ce38cd303cf4ddc50e197785a61e27831e368d7e48c076d8cc7dffa46c27aa",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/panfrost/panfrost_renderer.c",
+      "sha256": "763104159624ee112ce6a5d8387c917d48f0d5526c01d8c529f703449e100504",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/panfrost/panfrost_renderer.h",
+      "sha256": "a048cb26949f848859a3f2d55c50a8a51dbe178b488da28380a503d5dfc4f6dc",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/panfrost/panfrost_resource.c",
+      "sha256": "86c16674f0eba21cce18417189cf5f615b9bc1bd36ae426e47e41522428dc784",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm/panfrost/panfrost_resource.h",
+      "sha256": "b9148d9a659c9fe62924f19879489ec220b6258faee825ace4fc48e73917ddec",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/drm_hw.h",
+      "sha256": "965dc3c5616eb78c13180319c68d915db5d30e548029c6c370bde8149217d4ea",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/cso_cache/cso_cache.c",
+      "sha256": "88a296ad627e49f22d3e58b6c70c2a656f8c3e7a6fba652f16332c172b12737c",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/cso_cache/cso_cache.h",
+      "sha256": "84ce8070d4af061f51e887ce7d80ce8fa9d81633205cf16bd61e42832d2cf1a0",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/cso_cache/cso_hash.c",
+      "sha256": "385fbd6abb5cfdb8fe0b982f07bdc2b98e2edaa50910b26681ab500c48d88514",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/cso_cache/cso_hash.h",
+      "sha256": "189444cd8c4b98327d79f0c33c5b63231854ab6419f9fe18b20e829510bcd66f",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_build.c",
+      "sha256": "45867deeb665f4ca86bc0b755ea3e72d320cb01ef881b6a808e9f332b0a040c3",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_build.h",
+      "sha256": "5f3c327979b3043649b9df678b0e359d387f334e9573c16bd4a263c5452da039",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_dump.c",
+      "sha256": "747fc8eb4df95202ea8192b377751021480ec7f430ba458936045a999d7f39bc",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_dump.h",
+      "sha256": "94cb5b4d80dc53937819a8dce44344ae63633e418174d3f8674668e1a74f49f4",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_info.c",
+      "sha256": "2419cdd3a6322cee5da57d666012504c7b6500acb228418334b8183aa7ec1833",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_info.h",
+      "sha256": "d20f7d0697a35196c5893d9454016b1cbe58d0b5dfe1eadec23b692271de0568",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_iterate.c",
+      "sha256": "1767a12cd5be68c04ec5f94a8ec27559913708c9eee13ba524919ee376c85879",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_iterate.h",
+      "sha256": "29a5f6c96dc4e3483a8afc1f6fdd035fabb29dbcd354bb316d5a005c7feb34db",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_parse.c",
+      "sha256": "c08c03b75cc74dc8d30231773ed357ddbcbf5b792d303164882ad996c89d91bd",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_parse.h",
+      "sha256": "3fb35f0187777fffcbbd9b5f12d3f17f7012e925439f5b959fc9c6876230ef1c",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_sanity.c",
+      "sha256": "f5bc791e3488f2ae35ef1156b7953620de38601bbb4418984d039af5a0c14e51",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_sanity.h",
+      "sha256": "beac1b1c6680faf9cbcb660324b445a7664ea22fdc1ffb69f9ccfbac5fbf0bac",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_scan.c",
+      "sha256": "c77892860df340b883c5e191577006f6ba5b0f07eb4ca6d74ec5e6466eac0975",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_scan.h",
+      "sha256": "16f4742f1f8563703686aec4dbfade31ebaee2d1357f69ff525678919e0fc928",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_strings.c",
+      "sha256": "e1c3909633b5acd3ff445ce3ddde249457ca92d1ba571269162b7eb5903f513f",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_strings.h",
+      "sha256": "12d42a3b23f78824c93a5115e479d437f21bb03745b647a9004feaef74a42abb",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_text.c",
+      "sha256": "098eccf299e009975c7395a1cec4fd04baefd80e7380b366f3331b71f6204b8a",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_text.h",
+      "sha256": "e3a4c2c7af363e952c4b32b71c9b6f5517718392ed9572b86f27d27151e8af9c",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_util.c",
+      "sha256": "dbab8d2d314a647c9639d9dd9e6947d3b920346a4680d3fe8102e7497241e4ce",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/tgsi/tgsi_util.h",
+      "sha256": "f3b4b296b9f0ccc1b8ad802bca91597efd12e08c551ccbce3b94fc23467a8fc1",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_debug_describe.c",
+      "sha256": "f4b5161284f4b7b129b11c3e60e17f2d74c22d5b2e846e97d96954cfcf4af2f7",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_debug_describe.h",
+      "sha256": "002511b4833ea6665b0aa6bd9010a0d999a58a4f8d91cb32de7fc30ff28f76ab",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_debug_refcnt.h",
+      "sha256": "2f173c1b54038fcd432933611687632ab2eac27a94511c615a9ab0c302a8c7b9",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_dual_blend.h",
+      "sha256": "d89ae1699f12903b6487858c88994b55878d0a97824787d4a09dcf99bc943d38",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_format.c",
+      "sha256": "215c240709c9034b86972641089224fe97e5db10e2f56ccae84b4bcefd551da3",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_format.h",
+      "sha256": "3e2f6ad3d5c933ca9fd0124b3ae66a1584fc2ae57f761f2e147b497473384f51",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_format.yaml",
+      "sha256": "6c2d3255351b90612afee88e9758b603c244cc81f26d25e0000f263d50c06a10",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_format_parse.py",
+      "sha256": "718ba46b27fbec2e0026ca8e2480a6b4992583a9b2bd4e2a90eee2a64f8a6ee7",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_format_s3tc.h",
+      "sha256": "653113e5628c6ab84f5dd680cc658a992901011435332b2c445adabd0131587c",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_format_table.py",
+      "sha256": "4fd54a3df7c3ccd37c3cd429953956799fa4d5113d147d60d8cf5d48e6415087",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_half.h",
+      "sha256": "1dbf9c1f910545a2b8a66b84a13279ca9f76d3d53833001c2932dde756c0cc14",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_hash_table.c",
+      "sha256": "7390cbd3843c20bc62908de6c9e4fd26bf1a16e6d95c321d3f554e03ed05d977",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_hash_table.h",
+      "sha256": "8d4f8e8c13b6f5c953bb010579d24fc3727bb6826f455f83a9f67bfc3f627b9b",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_inlines.h",
+      "sha256": "52961188ed9a0cd849baabdbcce5fb1701f0bb8dc02e64115e82cbe2cac89866",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_pointer.h",
+      "sha256": "238fede43e8c914f926461a6e332bc475a67aaeafa912602d325b826b1c4dbfd",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_prim.h",
+      "sha256": "8b4fddd7a11f08c7dd2d90a2b8f1f91abbfeaf849cc5f21425a5c80375b396d4",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_texture.c",
+      "sha256": "c6ad1f176aada7f032c477aada550200bbc0e254bd320e77048255e844dfe903",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/auxiliary/util/u_texture.h",
+      "sha256": "47c7a56f6dbd2ced9c23e6a3c5f4344036cfd022efac51ba0bb3d9a21a946b0f",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/include/pipe/p_defines.h",
+      "sha256": "29b02c15399768ab74054e711f6633c407cf5f952f591c046e7542b82e54a008",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/include/pipe/p_shader_tokens.h",
+      "sha256": "48d2cedf0e97e4a685c20acb59bc8dd1317e0b2ba9166e9c4ac81fedda2e61f9",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/include/pipe/p_state.h",
+      "sha256": "4c9b59a7e9827314dcac5b7492ecd0cc62bd585d662f0611e542af70858c9dbe",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/include/pipe/p_video_enums.h",
+      "sha256": "0464388b8de9ac4a49b3dcd9d7a48dabeb5ad0198d8bf0959e08f9f8884d2db0",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/include/pipe/p_video_state.h",
+      "sha256": "a69cdfcc8e0ef27b21073e5eb1a1c07ae397b14a8cdb00d1311a0b04de5a6eca",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/gallium/meson.build",
+      "sha256": "39680ed79a59214d2bea59a66e2ce12a1b1bd75215d7c6d7fc2ed685bf3579b0",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/compat/c11/threads.h",
+      "sha256": "9deee1e688e060945cdd9c795310bdf9fa8578815a18a10d22fa39135a626f85",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/compat/c11/threads_posix.h",
+      "sha256": "85b7ee6822ca84428e259d2f993f324133cfce2b944a252d3d599ed80ce56df3",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/compat/c11/threads_win32.h",
+      "sha256": "0f0b528d93bd86a011abc1123c7ebd75d59ac42c0e71400f29557198e7b858f5",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/compat/c11_compat.h",
+      "sha256": "103fedb48f658d36cb416c9c9e5ea4d70dff181aab551fcb1028107d098ffa3e",
+      "spdx_observations": [
+        "MIT */"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/compat/c99_compat.h",
+      "sha256": "92445314d5fb3eff3a12eaf4cc864f9b459862a99594403b36ea79dfe149d267",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/compat/no_extern_c.h",
+      "sha256": "60883a8d2b2978b861ef686c5a9afb41cf91ffec7c56baca89c626e7fea2d385",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/meson.build",
+      "sha256": "11031cdd539ccff7f7209f0af37b8976cec684ededb693705cf1f5cd8e34d659",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/pipe/p_compiler.h",
+      "sha256": "cea977fedff656415c98ca4ac98d7ba4649c7bde65730f76a2e7a94034519e81",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/pipe/p_config.h",
+      "sha256": "86c0234de12412f65f8a53f1e9f619841d2e60a2b0e32b1ba99961b78c698985",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/anon_file.c",
+      "sha256": "c2704186cddc74c67919789a4d3ce849120b0e85c41d0e04f339876645b63d36",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/anon_file.h",
+      "sha256": "875f3872d37ad9240ef2d00745e82a7f4728b77362eff1cbf7093a22f0c70ca3",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/bitscan.c",
+      "sha256": "da1da8e4965c273874792f7f9ab70ab418d979e4e86212e9d0cbfe834825d8b5",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/bitscan.h",
+      "sha256": "afa4325d0ed38985bf00b547788a3b73c66a97a4513a3beb516e55b5fead5879",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/compiler.h",
+      "sha256": "c21c71ca9b68e3333111e4f0a1fb287b1401cccf38b6f0dbf8029fc67052b5db",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/detect_os.h",
+      "sha256": "6d45904758bf3b5a67c0fa3829534461f1c8b276f55328f58a7cbac1d3770f95",
+      "spdx_observations": [
+        "MIT */"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/fast_urem_by_const.h",
+      "sha256": "e108fce804616c47d071dfe4a04163eec1126e448ed1aa89abb6b3a6d772bd5b",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/hash_table.c",
+      "sha256": "844996d333de0612185ea310dd0191a2ca83eb2f43e162d1281e83a0aeae90dc",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/hash_table.h",
+      "sha256": "9189e93d161af045eee3fca6f47aa164313e1668ab7341c69987a0f3ada24352",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/libsync.h",
+      "sha256": "550098b708c1b4ef1590484662d2de474dcb5007115382c315d4b9f05741ead1",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/list.h",
+      "sha256": "b9a8fcb50769d3bfa32163b8fceff6c316de6b8d3dacec8f06ebebda926ac154",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/macros.h",
+      "sha256": "a6d424c804a9dd0e22f9bfe5fe332554b3440a13929d0aecf93f571ce9e9db8d",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/os_file.c",
+      "sha256": "b5994f2757678c4d0c0a440e094d552d871c4b38fd0735301f48379ad4571ca9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/os_file.h",
+      "sha256": "20fac46c4ecabe609d48f948940546c92207d9295a95f0230ddb0a41b338de09",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/os_memory.h",
+      "sha256": "d77e951306a5027123a7c64675e10b23af8de03ea0673e84cbd935f93284e73f",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/os_memory_aligned.h",
+      "sha256": "12d86fa94be38c13f7eeebdf313795e1267dd5a7187d2f0072e0e896f41702f6",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/os_memory_stdc.h",
+      "sha256": "07360363b88c927065e10df71bebf6c8a0cc3b9167c9dfce55f2d65f11e6f787",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/os_misc.c",
+      "sha256": "26b0b753e766acdb538fbb9eac3f519a5a034af704a82f80fd74d8907d1980cf",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/os_misc.h",
+      "sha256": "3b88b89e0227de413926a9907d660c4b967ee5fe15c9e47977ecfe7091823ceb",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/ralloc.c",
+      "sha256": "8baa5088db8524fdf0d7cf8aed3c98c410fa2b183597b3abe95a609fa894d3fd",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/ralloc.h",
+      "sha256": "85d4da757efed5b316dc8ca4b337c356889b4b051c283bd9433d76aae7c87be3",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_atomic.h",
+      "sha256": "cd3c5ca84af9a2aae50517e8735aacf7e72edce326504d60c9c239f5c7ab3d0c",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_cpu_detect.c",
+      "sha256": "131102fb13a8a932a171404c9d3e70dc00643e05500a9e67770c502fec473e77",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_cpu_detect.h",
+      "sha256": "8604274ae2e6371915d154811dce3a86c97a59f7092f81f9cbcc852fb69f1616",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_debug.c",
+      "sha256": "9a3f45a3ed1cb45cd6b8543181b06aa30a6ef1ca57a0fca2678900f9c42b5a4d",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_debug.h",
+      "sha256": "652e2cbc07d44cee7de3fa8cf2e30edc816bb061393de2f43f6d99d99e798ad8",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_endian.h",
+      "sha256": "088a97ceb214f120fabfe4a0eb8924fb1655de982525548bd867e3b45931b409",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_formats.h",
+      "sha256": "3fb34a11387b6c625a20862bd5204fc1b5dfb874d2a5f718ba6fa37953925cfc",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_math.c",
+      "sha256": "73c2897c45d167f944737ccfa6e428bc14424d2bfcc53c7bad2d1cee02bb86cc",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_math.h",
+      "sha256": "1ba82ca8f9eaaac9b48b5ffbb3fa59edbd4f91051f6bbdd8bf2dc6d375a2620a",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_memory.h",
+      "sha256": "c5db17c724c70283ddbe04165722f6988d4e0eb9aa3602ae472feff016649af9",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_string.h",
+      "sha256": "2c5615fc0be8f391051e2302dd1b1985eba5c5ece4922f511f8da07c59cf2598",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/u_thread.h",
+      "sha256": "7964562cc867526b468d8266b9ab4d086f3c812c07d6504cbaa11da0e25516e4",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mesa/util/xxhash.h",
+      "sha256": "214f2f7831f8a4f3cfc454b478de47bcf8b2ed0f2f9764acb444d045f47d6455",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/meson.build",
+      "sha256": "e93b9d606e91dfa80a1f97f064b3ea0696d293ffe9a3ea00aa9118b6e71c3995",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mman_win32.c",
+      "sha256": "a208b887bc22a3d9b4c29da19c19068c4a11da3b5d14a6a601907119b71fe406",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/mman_win32.h",
+      "sha256": "15d350830dc6f2e53cc4bdb2e01f31f2a63f3fa422b3b36e4402c2130e608b85",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_common_cs.h",
+      "sha256": "6be1ede0e34a9440263282c357e2ab85dae17a16185e4fca2a9b200bb1ae64a1",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_common_cs_helpers.h",
+      "sha256": "6c12cf2f6b0e498d1b32d63e78f7f97063cd38efef99def8f8f44ad0dec088b5",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_common_types.h",
+      "sha256": "5dd04c376a7b400c690fa15466b5a1c6cd10c801274774fba68a7fa6fdf080c0",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_defs.h",
+      "sha256": "30c843d723860bfda07d1c6e72262d56dc5224f9ffb61d0d8f9f7e645a4ec402",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_directx_types.h",
+      "sha256": "2683f9233f73aa3a637623b4a376a459f411400b2e6996abc6c8076774e28237",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host.h",
+      "sha256": "c3a4239ced237c90f1e66a4aa24adfda4c2de9c9e9a2dd1e414c194dd6419b19",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_cs.h",
+      "sha256": "94a34c9609c0813457ff500d8690414f21be5ee8444b3f5fcdd29d382b569832",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_dispatch.h",
+      "sha256": "38d1f4abcef1671a6bab330f194a81b00e1a7de3e534351ca9236d0c437a2787",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_dispatch_types.h",
+      "sha256": "dc0009d4d3039e3ff30c03bf19c8b793fee0e267167000dcab5f0758bc3a0421",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d10blob.h",
+      "sha256": "cf0e2a9e3f0a18186a57e096b7cc7afd1dffc9b4b63fc447f5de23f1f798898d",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11asynchronous.h",
+      "sha256": "b158cc9cf661ac97b4606105166fbc969a8750b93f02691363ee892bebdd5698",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11authenticatedchannel.h",
+      "sha256": "74298771ca63934230056a0b39bbc04c1818011f7279a663238839a5158b8b9f",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11blendstate.h",
+      "sha256": "d5241fb65cf610693d355eb28c36e11206a5d2f7dfc251a0c97416e34c9836d3",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11buffer.h",
+      "sha256": "854bbc1409ab114cda1d3dba65ef6c784e73dd2c34e1c7f637ee4920094ce1e5",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11classinstance.h",
+      "sha256": "aef5893e04b5703edb6d13ed1dc0a2297277d085c1d1fddb994b726e8ce7d2ec",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11classlinkage.h",
+      "sha256": "703ff8d03966f1d4ff64c8ab6a71b9d6b7e8cd98d6f91720b9a95d6fcda2c541",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11commandlist.h",
+      "sha256": "eb28e48a272fea03c582fa6bfeeddb69713b3fa78a11dd803ff1ebe29a95cf30",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11computeshader.h",
+      "sha256": "1a3ea8aa2bdc2357ba84aed36944075b0369f247d4310585eb82171c858c4b24",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11counter.h",
+      "sha256": "fda97c33b304cbad421bbabef026d9932370427ce41b9e7b020940610a1b0a16",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11cryptosession.h",
+      "sha256": "4e97e5cbb629a8126f36da6929679d073cdfeb53676a7633cb3f85fe1ad3d3f4",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11depthstencilstate.h",
+      "sha256": "c58d45ce3b1d5a18c59f7de15f4f238a22fa97f3663a5267ba8347cfb1d3b48e",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11depthstencilview.h",
+      "sha256": "f767e3c309eabf3d296d0d07851ed02c50b2e1deb9e190ffc2eabb84158db795",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11device.h",
+      "sha256": "2e0512a6239d7717499218ed718e1eb2b6e582baf16000d344ca1f9a6a971b4c",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11devicechild.h",
+      "sha256": "d03d67a4ec4d35d77ab3a1ccd483859181a5b00a7f38e1c277f9f807312216f5",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11devicecontext.h",
+      "sha256": "b88dd051687ffb6407d222a4c218f24d8d4afc97763b9eab022d8bc93d0355d8",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11domainshader.h",
+      "sha256": "07759da581772d2c38146bea1e966f9cbf607e44cef997a0314fffed9d35d36d",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11fence.h",
+      "sha256": "697c9b936a33a9ff0b3307a9fee40e091ad63990baaf164f1ee49753c7bfe470",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11geometryshader.h",
+      "sha256": "839b9d6b62901817468613d8771a950f0852ae018cb7b4bc390cb4489f22b6a2",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11hullshader.h",
+      "sha256": "d22a4d0f98a7dc83775178b76a203a7133d485ddf996e633cb305a64751aef41",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11inputlayout.h",
+      "sha256": "384a11e11b4acc0d8bd291baea67d06a0aa9886b3ef554d4f64c1ad5a004e386",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11multithread.h",
+      "sha256": "c6f00b3b714a82526ec43f828ad2f257198d8992cfcf3df2f31eb2fe46c461d1",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11on12device.h",
+      "sha256": "ae837dffd9da0722d7b8433460dfd1a27de78de37ac36922d826565394b004a6",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11pixelshader.h",
+      "sha256": "f98bc350f4fa3cd44a700f451c860022d5d9aaa87443f108432f4adc2868059c",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11predicate.h",
+      "sha256": "764ef7b51b749eed61b46b7fdcfbd8e88a608734d0d3173c3e89e10b0cafb60a",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11query.h",
+      "sha256": "217763bb6d75babcd69a095e48834aae0cedf32505b7c0c735552f0d3d4551ec",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11rasterizerstate.h",
+      "sha256": "c9b2371d2db264f4c9574ae71f6b02d68a6e2f93a7db5db25ac14c21850f54db",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11rendertargetview.h",
+      "sha256": "3009ed0c03c12f961c128284e0e376b600f389c29231cd179bbcc21741f9c62b",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11resource.h",
+      "sha256": "6e5cdd404666998afcbe15f61d1641727a719d0556313eae153607cfea0d4b1b",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11samplerstate.h",
+      "sha256": "83f4a52656a946e5194724f8c56ce72b2fe293c581d3d686d4990adee3f64ad2",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11shaderresourceview.h",
+      "sha256": "399ba44527eed9af897a21070e8fdc88ceb0992c9c86910ba0751cbe718db43c",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11texture1d.h",
+      "sha256": "a24f6acce76477fe2f38caf5aca1f25e4400649be80fca9081ce45bac5e22053",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11texture2d.h",
+      "sha256": "78ff719a4df02616a63fc6702b254803bcb745dfd3080d14f325e70aef3e43b9",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11texture3d.h",
+      "sha256": "64744f192a9974b289cc150d2f594714a4dbea6d6ce3757994e83b5b616548cb",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11unorderedaccessview.h",
+      "sha256": "fc5958c0429dd947a9298e04a736d34751df120d429f6245367c75b64ac93b41",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11vertexshader.h",
+      "sha256": "36c8f89354962802710147eb079bc38d951707830dd8f7c70c965275e334cb87",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11videocontext.h",
+      "sha256": "885166a4d763c14e0c2a8402e6f05b0b3b3ba89ef68d5c6b0531e702d016f639",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11videodecoder.h",
+      "sha256": "c34ffa7c798934d4a4b5ee98b87c94b496d4ff88fd5b558e447bf82666f78875",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11videodecoderoutputview.h",
+      "sha256": "1d4cfb205addd52014f1dfdefc4feea54e967dabe23b495df53ade4d9434f1ba",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11videodevice.h",
+      "sha256": "ac43822f773598c987dbdc039fc98446d97699d044f8ced72f5b4ea71eed4a37",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11videoprocessor.h",
+      "sha256": "fdbf1c0e35bbeef86d0413ff9c113787a3e5139db1cd48c09436cd88cb4d0767",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11videoprocessorenumerator.h",
+      "sha256": "af6855355abd3a912896481d266d1de96d21a84212fa180f7572a462150fd4fe",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11videoprocessorinputview.h",
+      "sha256": "28089f42a9050f9dc9f23c2308f9516161c77d82a0593849acde7562c4dffada",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11videoprocessoroutputview.h",
+      "sha256": "8f6a75ed6476a50d5939e1b7f5cf3524c2bef42b89809a324fde3a7b956e79e4",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d11view.h",
+      "sha256": "5f6ea9d1cc3d2a5a0228365697eb4d98f47fa5169056087d8cd9753c73e464d0",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12commandallocator.h",
+      "sha256": "2e7e303a34ceb91b3e418d519306ec7ccecb598ea89bfe6427019c0f897001b8",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12commandlist.h",
+      "sha256": "ad4a9915232e148b43144e5b9927fdc2e25e527b599c8dbabbd2fd47a650b320",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12commandqueue.h",
+      "sha256": "ace324f661fa256dbd054f116dea7a63abed927d5621e9150822d27bbeedb561",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12commandsignature.h",
+      "sha256": "cbd93be93dcac6c5c72ec6e97a58c5702184f017cda107fe447fa578402e0f87",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12descriptorheap.h",
+      "sha256": "00e52593f08b56055b1621b90e3b50cb8018220929699b3a979d5025d40d7ce6",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12device.h",
+      "sha256": "a1e3498589e082b157acbf739d524619bf517631993b4473d0063cbe04868479",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12devicechild.h",
+      "sha256": "5435965f1b0fa5204e481c01496ace6e7294d6530d7c3c2d82a0d99f09f341ad",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12deviceconfiguration.h",
+      "sha256": "7653e7048a0e4396a400d90312f3a92ddbcfd9571b917fcadf7d1458b052d6d3",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12devicefactory.h",
+      "sha256": "051fa60c08ba5ff96a622919eb869e76e7dc01afd804aec0810dd178e73a7743",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12deviceremovedextendeddata.h",
+      "sha256": "04e8561c19a02a212e9cf755222ebdbe2c1ca7ff18e9468b9d226865c44bc7de",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12deviceremovedextendeddatasettings.h",
+      "sha256": "5faf5f887912b4a391ff862b92ee492a53e20c99944e422f9a68c1c88b469cd3",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12fence.h",
+      "sha256": "dcdbbbc3751b7058b72f92876a99766ba1826a8a52d1f1b3b660c4a99ddcd934",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12graphicscommandlist.h",
+      "sha256": "dcbd112453c44c55dafb9a6358c6a2366dc9b321624f7a6cc526872a925b0bd2",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12heap.h",
+      "sha256": "ad3504c1c13a22c7642be42f4763db6ca0927ac95063727fc356f9f8897f8808",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12lifetimeowner.h",
+      "sha256": "41ebf1d651de0bb9396f2d672350c3a00471058f340553c43cd246bbd736d926",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12lifetimetracker.h",
+      "sha256": "d3fbbe95b3b23ab0f15c2d64159210b2b78d7f27d443825478befe84de93b64c",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12metacommand.h",
+      "sha256": "fed068a52ab7691bf2c4bbe44987a7d7c5de0d8ad3e94138cfb4cdca0398ebff",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12object.h",
+      "sha256": "b303e84cabd994c17995b4dcec90c784fe8dbf20b89e5fcc4c780203e1df17c1",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12pageable.h",
+      "sha256": "a6ca556cf114c607472acfc1172661896fb356cb9bb18f2c61025c471d79e768",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12pipelinelibrary.h",
+      "sha256": "1c515572c31d4400d430d9a71973d6c1ae9963532077e5a71cbab6700dcdd0d0",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12pipelinestate.h",
+      "sha256": "62f905543583870dd87883d9eb9587d08ba0325ee309dad6a12e1c91259bbc12",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12protectedresourcesession.h",
+      "sha256": "e48be9c5bd355bd8c4409f8d47057f9987f510c38fe8eb1630f7092f8577043b",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12protectedsession.h",
+      "sha256": "bd791d6760db585192da2601b4fb38871cf769e0af01e17102d9e68743429211",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12queryheap.h",
+      "sha256": "12d2e9a0ea97a1bca6c45737021094da582f2ccf94db0c5124ac5f7b7bc12ae0",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12resource.h",
+      "sha256": "5178ccf9e68bb118f5c8d62b9ffdc1f5105f24da01dc04568b04fe3c527a4661",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12rootsignature.h",
+      "sha256": "370f6984959bddecc192a588b17034934448c4695b5d9c4757b7c361cd15b3ad",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12rootsignaturedeserializer.h",
+      "sha256": "b1d9c73af5054957683b9a1f46aa2ca7a7bfafcb4c5e1ee76c6a844461d1c50e",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12sdkconfiguration.h",
+      "sha256": "ada8deab985dcfb5f9f8fc99b755a2ba2eb396f5ad39fd58b73fbe3a243eefa7",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12shadercachesession.h",
+      "sha256": "738bd0d30ef9faf6a5c118811ecc045b9a083c86637d72c2a1b7581fd6ef3023",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12stateobject.h",
+      "sha256": "03c7c5bf5f517c2a5b5c991f49fee8c78b8b935e96cee7016a3e6d0b4c1d0f8b",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12stateobjectproperties.h",
+      "sha256": "ce6cd5300a7974796b901ff660bfb76f9504278fe8b40d12e3bf90bf2aa4e955",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12swapchainassistant.h",
+      "sha256": "0e4dc5d8fb87b7c8decfaf71cb71723356eb3db5086c3e42db836453594e817c",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12tools.h",
+      "sha256": "34e482d2e0dd1f8dbafdcf0ffe7e4a6c6658317a27dd32758766150f4b073934",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12versionedrootsignaturedeserializer.h",
+      "sha256": "9ab6771f34959704df5a3067970a8d59fb64a9ec131e3a107ccd39db5f25b9f6",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12virtualizationguestdevice.h",
+      "sha256": "048c65e1eb14087fdd4c5f54959882a06914c04d103726fa401cb4a6dcb0f49b",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3d12workgraphproperties.h",
+      "sha256": "11638f274dae908e024c5a20ab292b98f4e5533b4cf5ca32c536edd4ca67a9f6",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3ddestructionnotifier.h",
+      "sha256": "b74b5daea2b5a84059ec317fffa7ac4514babbf50c65ff4749dc96ed5cde9da9",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3ddevicecontextstate.h",
+      "sha256": "7a8789f75565322cf8ecd794893022fec5aef2166585c99a00c00c5cd560d946",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_id3duserdefinedannotation.h",
+      "sha256": "9da8b71828d8ac0699c3c327247802e418bb052f0fd7e05f3b7d40ea0f8844fa",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgiadapter.h",
+      "sha256": "aade50b8f41d560cbdd4f4b00bb472abfee60c762b0da49f4d67d6204c15b649",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgidecodeswapchain.h",
+      "sha256": "bd434049f31dcb6a68947cd19c798af22d108a4c1d88cc584e9033bee1c3d86f",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgidevice.h",
+      "sha256": "b93c7f869b6970be57902456019cedc640fb89cf0598988ce3c3b1945435cd97",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgidevicesubobject.h",
+      "sha256": "11f4e9b831dfa4b88035704adf81712a1a9cb620f2a954a847ba5b2b45fb3766",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgidisplaycontrol.h",
+      "sha256": "000f914807438efd3ecfc9e847066b1bfeace7f7961e185e429824b1d13d0c0d",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgifactory.h",
+      "sha256": "a6f851056c5a948f39c06ce4853fbdc7a11ce1408fe2d4f33675602eabf35022",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgifactorymedia.h",
+      "sha256": "6d7d384c2f7c25e9a24ea055277e02bfd33fc7a103afbaf8406ff2071a3f5111",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgikeyedmutex.h",
+      "sha256": "ca29c7b0462da5be6591515b3072793f7a183d665e8b2d8966e72b0542fe64d4",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgiobject.h",
+      "sha256": "92602674be5c98fdf927eb03df1f8d61ce4c65cac33a67d005e039eaa551c43f",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgioutput.h",
+      "sha256": "00184b61d00989c4df14339c9166b5593a56abbd407c1651c0f8748aa336c55c",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgioutputduplication.h",
+      "sha256": "fc0c964396f0788d75e49ddcf9056aba85d6b5b1a771ca1294b9e5233b24d87d",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgiresource.h",
+      "sha256": "d581e63916c17a32ccd27bc4b95b64ad79cb5c68d5cb5ce7359541e1a8d92527",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgisurface.h",
+      "sha256": "aecce9b45c476904b80aa35acb688b5833066b6af9b0f803e37d1631ed508a17",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgiswapchain.h",
+      "sha256": "6cb24f4ff293f994a30087e1d3cc83b69941f390676cb8c39ea21539a5c0bc4e",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_idxgiswapchainmedia.h",
+      "sha256": "daf4388d771257aa3f8d690ac0b13355233583cc1ba7be62bcef5e3d5d3fcda3",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_structs.h",
+      "sha256": "ed511330bdc41e69cf5eeac76321ef445d22da3d27f52cdf58eac134c1b90334",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/neptune-protocol/npt_protocol_host_toplevel.h",
+      "sha256": "6d49a2c35f631f103f29c3ec8cde1f2cf82c982043c2a37cc8858dc5bc8ae2cf",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_com.h",
+      "sha256": "0087a45dd6bd4422ecfc729c9b2a92576cfcf91eafc0b0589efb876f9568de87",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_common.c",
+      "sha256": "c9eb871dcf3647382e647ae2a686a7dc8d506219e51b3bf8870c85e6f7215667",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_common.h",
+      "sha256": "16b8bbb9af1df2bef3f542acc194f218100085ba21b997004f951443f9bce957",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_context.c",
+      "sha256": "088e262789116f1451ee7553ee3d34a5fc08cc5f96763202c6047f4ff5579e83",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_context.h",
+      "sha256": "d0bb9e873c0c12fa7f5432221c8043799cd2da588d8030ad523629a980ab10da",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_cs.c",
+      "sha256": "febb15687bb8baa1de0e5ffaddd998f7fc8ce6ab6babd9e7b28b701fd552273c",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_cs.h",
+      "sha256": "3c7b7687b5a9a8899d92e9356e04366defb31034fb4410f50594dadf58a11090",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_dispatch.c",
+      "sha256": "0be5417468a57a540c0d62fdafb2756c8d2d4d6913ee11ee391c26f8caa126a4",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_dispatch.h",
+      "sha256": "eb654f5496bf6e452ef48e6fd33cd3da0eb8e23dde026ba1c43ed2953e7ae796",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_event.c",
+      "sha256": "18bc03c5db8809629b7d1d20cfca58d887857b644c5529d99754d2c6a874f113",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_event.h",
+      "sha256": "413465113036155d4d457b32dd2820cf0aed2c36d5721f266270858f61f6b204",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_feedback.c",
+      "sha256": "d03c0b32f5958936ec335d084eaf55015fd69c5ee4ae3b6405e28436fba16078",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_feedback.h",
+      "sha256": "4f0fca866989a8368b4012ddd9d54656dce08cb1245231ef44a9b609fbe3fe3a",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_library.c",
+      "sha256": "08004ace3ca2d6fa0b4d5ccbe1b105d6982f29c7c285c6590cfe1b2f9b513fb5",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_library.h",
+      "sha256": "32cb51e046da2479da52b2c630745c4f31fb9b100eacf368ba43a90226b927a5",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_overrides.h",
+      "sha256": "768f8ad401b07d2270f6d69479dff26482e2c0d684899fde34f433fa7479846e",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_overrides_d3d11_fence.c",
+      "sha256": "85bd6246117d3857ee3bf99f2f196a9541768f1532fbac221b64840c60881eed",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_overrides_d3d11_query.c",
+      "sha256": "4947de7a6ea111aa25b74ba65ccfa64637dad9b41e13458a95ff293ac8e717d4",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_overrides_shared_handle.c",
+      "sha256": "5372d6b5db24e553096e18d95af67001d993eabc6be050812abfd3a4873d0d26",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_overrides_toplevel.c",
+      "sha256": "de7562c28182e55a402002cd0ed631143630fc7ff6c634db0e72110493c43fd2",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_profile.c",
+      "sha256": "fd00334c0f75620e78ce2a1388628ac1599c9749377a550454c9837cafe0acda",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_profile.h",
+      "sha256": "5f1b580f8a3433bc320d10f7475fd820cf648613edf093c229e080f2fbbdbee6",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_queue.c",
+      "sha256": "adee88a0dc57a15f808253d77ef1ed59cb9557263e737d91c8a9b58c1c04b8d0",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_queue.h",
+      "sha256": "3cdd9aeb5b9d5f7ab47436f57af1d9a4657769249a1f87da8ca82dd5687f4fb9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_renderer.c",
+      "sha256": "49a3bde2c15ff7bc68867895eb1af6e62a713acdee1d5f7b26300dacb9d88e44",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_renderer.h",
+      "sha256": "862c68d699c6152162311744bd22fba6a4615d3fe775f01a7e594584ca1d36ee",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_resource.c",
+      "sha256": "370e810a62f3fe075d4c5c125f837eba623243a209a26145cbae977063ce30c3",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_resource.h",
+      "sha256": "0be70a015b56b1abe226555f5b55694e661b316fb246bd19fee2af0acb0f6a42",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_ring.c",
+      "sha256": "16dc04820bddd2e21a0ee848c8a67f697db8818a6ddc18ca56b230ddc38492c0",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_ring.h",
+      "sha256": "cbce2099405a4e6bd143ba14a9e7819f635601f88926c8e6f6b8a8b5382f59ff",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_shared.c",
+      "sha256": "c2e3bebab077b011b924e010936d91613507b0338d8839d4e3f7089ea6e44da9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_shared.h",
+      "sha256": "9f7f5021636dea2bf0fa372b2d62d5cbfcc6319aee4604c3af1af2a9aab4faea",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune/npt_transport_defs.h",
+      "sha256": "84a45cc7e1e2cef1a791fa2135d36292d51ec3dc7af518c94984cfc82bcd2472",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/neptune_hw.h",
+      "sha256": "127f7dac46f783abb9f4a2c6f06b26bf813b7c451d86ac04033dc792e7b71e8a",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_client.c",
+      "sha256": "b76e93db2dca9a1161b1f3a5c285425a8f3e5fa185e67c16d3c8cb99946db6f3",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_client.h",
+      "sha256": "f1f0e9239cf918457c9e404a5869d5bd1b657bed39f111f705d90951e5babfe9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_common.c",
+      "sha256": "8e09d116cbbd5e0cee455f56cff6ea331313d4a2bc57fbeecea70cfe140d5dd7",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_common.h",
+      "sha256": "5848006491cb9c5b88c2f42fe6347d8848d3e2c82966a40fe176b18fd1338918",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_context.c",
+      "sha256": "7af68db0fe13e3a587718f32c88155da4750f8e3425cfdcb61c169747ee99654",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_context.h",
+      "sha256": "ab1e0932d24f31410adc72394786b911efc65277762f6feae0536f383e9b9b9e",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_renderer.c",
+      "sha256": "cfd0177ed39e1d822d06d570740274ec0a77fb9b0a0d56b36638984c64adf6a6",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_renderer.h",
+      "sha256": "76fb442cc877768085df7873979753c91b4a455bd3505071cde549692b231584",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_server.c",
+      "sha256": "9b89da760ca68a10b98786f5c38f5ed98bc2c3905828b717eb45a4437e6f4550",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_server.h",
+      "sha256": "be6e43ecd1de988225d07abb15394c9bad1bc2ae4a19f392a7963f80ae8bdd05",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_socket.c",
+      "sha256": "bb7a49176b1a6c5de16504cb743334ed0079da10bdba294f51818abe5568554c",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/proxy/proxy_socket.h",
+      "sha256": "6d038d22450160fc9dbbf9813638cba04652370177e4d1d28627caa27a903020",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/.clang-format",
+      "sha256": "fdd2a7f75cf706c099d8a0f8cf58fd9f0c95b3ec42cde39c28e7bc86f01e8c32",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_platform.h",
+      "sha256": "949d517bb83e1d88fd4f1cef02bd3cb9ab50d44e8354cc68227cf2dccfdd3307",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codec_av1std.h",
+      "sha256": "3443226503a8bcd6b828dabacb8ebe40ece32d6d37274ffd2d855a504629c968",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codec_av1std_decode.h",
+      "sha256": "2b912389d39d6627ee8af01e052e9557d213b27c0b79a0e25f5366cfe1942f1a",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codec_av1std_encode.h",
+      "sha256": "93ad363de123988cd7b27acc7930f7f93497bc2e5d74f8420ee8ba18e8746e0a",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codec_h264std.h",
+      "sha256": "0b715c26af3eecc950ebedcf6831fd8b8a7d6c662780fd8b8a37d9082ac07fae",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codec_h264std_decode.h",
+      "sha256": "9667ecc76eaba22e311e5d2d48b38af47ca307865ae35477897790343ba3ad14",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codec_h264std_encode.h",
+      "sha256": "c68a1fa4ebadd1b50992a61fb93310a6686d5ea932b91b850d3ad9bc8dec488e",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codec_h265std.h",
+      "sha256": "42a2daf1b396f1071f1855262bcadedd544b90da67e2c90d24885720177adf83",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codec_h265std_decode.h",
+      "sha256": "38a7c0d6688280795efe00f9ce8506795afbbe558300c9f7eacd764daa42f7e2",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codec_h265std_encode.h",
+      "sha256": "aa8c75beac0962abf752a5ec741a42b1a108ee28fb6b3abcdc995e57e20c6c14",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codec_vp9std.h",
+      "sha256": "80df697fad03a9acddadb8ae4944bb25b5df4b1a427157ad7fbdeb77112a3c89",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codec_vp9std_decode.h",
+      "sha256": "318a21532405f31a7b977c340effbf5bff30790734153c29ed6ad9a8230efbaf",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vk_video/vulkan_video_codecs_common.h",
+      "sha256": "7afc98e84d3bea72e40a65161463abbd4be2ff1e1853eca3f8c331afb7329a8b",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer.h",
+      "sha256": "16c2dbe5a77b879af6b0475530bbbee64cb8334d6991f4b71145c2fae994a32f",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_acceleration_structure.h",
+      "sha256": "f7729ff81d641a7c75571a16a523ba5d0a06c98e3a80b0f759c71201e1701861",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_buffer.h",
+      "sha256": "7914d0e9bd82ddfb7aed42c56582dd85544d0698fec8a5d131d37d10b335d540",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_buffer_view.h",
+      "sha256": "064352a755bd1e42f3939bf8e43106d877922d399b816c539d1e4786f56f0eb6",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_command_buffer.h",
+      "sha256": "839c7023d68bbddd896d283a81f0d40f4a91210e5f281dedb353a4dc24e9d50b",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_command_pool.h",
+      "sha256": "b26f5a506c65e384dc69b03f3053d6933a4af2cbc4fc1f1351b6e2f1ac00ac9a",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_cs.h",
+      "sha256": "c8e1e7976966fa6c93b8bd628829de5798e8507778b71a6c3ecfc8f7e65586a2",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_defines.h",
+      "sha256": "7f510805d388519c9b5db0d9b01f70574cde91f216d247e04c3add542e721557",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_descriptor_heap.h",
+      "sha256": "141394285eb4b999e8ee001a9d6ab385d600dee2c8e4a9accb57b14ddfdeee80",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_descriptor_pool.h",
+      "sha256": "572fb369dc487a7a77d2eb0c21d5c7cbbf904739cb6e46a82f2eda7e154793b9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_descriptor_set.h",
+      "sha256": "8278c65056bf5345aa5fbbc04b3623d52ba62a13310b5c8b1aff91ab0ffb0410",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_descriptor_set_layout.h",
+      "sha256": "07dc3a58ac9032d856cc656466faac4ff57a20dae617e31f6f47804f53789267",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_descriptor_update_template.h",
+      "sha256": "6c557b2a3e9e9c82b4e57dd4ef03d6119846256769aa3557ab971e3690bd0871",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_device.h",
+      "sha256": "d81dad3c326fef1b415d7c5d489da0bd4eebb624ea4f33e27e6bc4d1e30ea516",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_device_memory.h",
+      "sha256": "951b26042f401db136954d240599734ee2707004aa8983e6ce7aa3cceec248a6",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_dispatches.h",
+      "sha256": "53bd6420fcd7856aa26de8f82e3d2ad04727b3e3df09bcbafaddc4092a86a74b",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_event.h",
+      "sha256": "39152d759e8a5e643d543f3d3461ac25dd748716c18580f12d57e2182ce21349",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_fence.h",
+      "sha256": "0af056e8c54ec439c7a9c1705e5d4185bec1653050838b39ab0f5123920ed983",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_framebuffer.h",
+      "sha256": "13d0b9764080ea37f14029822776144592aeb167c100144f3ef170595f11f1bb",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_handles.h",
+      "sha256": "68c9d7b47d418e928c8e4cb11f5fef74a30dea49abe2cfc2ef42d95e269f88c5",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_host_copy.h",
+      "sha256": "83e9230da3b0ea93bcefe2f4bd0f4ff8b096a6f68894a85025038dda36257ba5",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_image.h",
+      "sha256": "519cd3bdddacebbceafa24973d14b748ce399c06d379cbd2c46146cb0a313eb9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_image_view.h",
+      "sha256": "9f1618ff1afea394d9a73fd7e5ff3ce28cc4091e82ca2c0a554ad788bf73ec61",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_info.h",
+      "sha256": "41519a1d6bcb56af1f907a41e0655ccf5e7d4182091b451da8c4c842f418d463",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_instance.h",
+      "sha256": "4d9f9e6bac8c103296b6cc37f1edd9e9ba1e3d8b59fd5b944fe5472a13ba0ea9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_pipeline.h",
+      "sha256": "f32c08b8c384fdf4fa586ccacc81e71b444491963dc8434fafc5a91845e787a4",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_pipeline_cache.h",
+      "sha256": "240b6cf24068aefce157b7c0998dcd37cd3cbfb5af4521091024d763f47be83d",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_pipeline_layout.h",
+      "sha256": "0cfa0812b583c0a5cf88bbd108bb9c98838145751b6e433bb427c5b0d76477fc",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_private_data_slot.h",
+      "sha256": "5d3664b16a7eccd9283fd7d477cba7371eaabe8f52c77141e0a9b8657e240a80",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_query_pool.h",
+      "sha256": "08ff755733fad497956986840e072c33db0f6082faa2abc9ea2ff19796fa513b",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_queue.h",
+      "sha256": "854f5992e38c2c88cea0119cdb91e18caf1eee5a8dc337502d3d4ecddc0c79a0",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_render_pass.h",
+      "sha256": "fa85a7628260c1b2ab5204f59ca315a1c1a18932ebd38bf2c4ab072fdce134f8",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_sampler.h",
+      "sha256": "8625bcd9ed9dc3f4292064f5b05c575645a0b165f962145c53fbe655bd1f54fb",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_sampler_ycbcr_conversion.h",
+      "sha256": "7aa2aa0d3fb7f2b787d816a16e68f4a473ad8ec78d399bfd7846d5e0804a77e9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_semaphore.h",
+      "sha256": "03c8a47ab171580fe1a907986b7c024dfb2d695e92be9b816f28e4a05870dac6",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_shader_module.h",
+      "sha256": "3cca97ae34343ede40ab3a1ed98196db3af82d477ceeba70ff9a698080f6fcc0",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_structs.h",
+      "sha256": "dbaf7158acccd549493d5f65dc8ab573af779e80c553be2686e829493083d911",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_transport.h",
+      "sha256": "e12d238062a618d520bb5f710204f7cdb680865fc3ea1d17593ac28a3d75b208",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_types.h",
+      "sha256": "63ecab31f68308ac3b4a6a98e773e9e819a874bdf80a6cd72ce1ed55ec7928e1",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vn_protocol_renderer_util.h",
+      "sha256": "73c9059f6f71086d81e2409592420f6e995d119baf94cb0521921dc663d08bcf",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vulkan.h",
+      "sha256": "72b952cc6de70ee12d118d3095e80346b42ff01cfc6f2bbb37ec01800eab1da6",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vulkan_beta.h",
+      "sha256": "0c8306cc75db2a51fe5c29654afde8587f44fc84c2d123eaadf538e86dd0541c",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vulkan_core.h",
+      "sha256": "268b256967a69bafdb9af9cca24a741a3043806e216b801580a46b7ce121ecf6",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/venus-protocol/vulkan_metal.h",
+      "sha256": "8f84536896b8d3c6c49883ce34242f8922840617d0b184b338c0f83da5bfaaaa",
+      "spdx_observations": [
+        "Apache-2.0"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_acceleration_structure.c",
+      "sha256": "8ba7455fc2c3704defbfb7d09eb86bc6cb0e1a0db248250e7ee8348afe1da74d",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_acceleration_structure.h",
+      "sha256": "03963f89933dd43218e0ed7a89baab24185ebcc82a6ad0b8cbc99a4a422f3658",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_allocator.c",
+      "sha256": "08b35769608547804ccd903c7a6198953aa5724ed3d88de094c79cac4ac86bf7",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_allocator.h",
+      "sha256": "f30079a24baa66b3b090e6081263fe6da8cb871a02b010b725fc74110c13035c",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_buffer.c",
+      "sha256": "135e964e21a0b2e45acacd735b145e822140462db3cce059f47dcef628409985",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_buffer.h",
+      "sha256": "c3b301582f32bb792ffe39b030ac6a2309fce916864edd9a2d8731406681ffef",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_command_buffer.c",
+      "sha256": "6ca26423b5e5f4b238a8f914359a0fe45ad7da155c21053a36eb49c04ec93ae6",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_command_buffer.h",
+      "sha256": "d254bc5ba3c78c9c01c6583446b59f4676f63a5f78384c1e460807f7613c3118",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_common.c",
+      "sha256": "d16a4bfaf4691f0eff58cc1039062a11b9e9698938203ccac932e68829b9fb00",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_common.h",
+      "sha256": "989fe5af07115bc973016fac8b6e59c50d4da35a7bd0902dbb0e465a961c99ea",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_context.c",
+      "sha256": "10b9c514043bc69bdaddeac992ea7946801db06c776e11d40c48856071296391",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_context.h",
+      "sha256": "e4f49f6704855b52635d4359ee0bfbb793ead6c518f2466693c1f4f3a0ac762a",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_cs.c",
+      "sha256": "d924be4da709c93953e36f690d5efc6da33dcd8b33327bd620cb5c7a5c71404d",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_cs.h",
+      "sha256": "55a92cc502bee7a6d3ff721086f58e9d193de95cce6d019638b99f93ec7a9f41",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_descriptor_heap.c",
+      "sha256": "3f95b3146c27249f2c5edeae3db48bcc41bcde5a05a571ffa671e92465d6aefc",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_descriptor_heap.h",
+      "sha256": "29e8aa9d8be6e55b0eaeadb0c35e8e2729c0dfddb49846bd174b8d030b7a3e7e",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_descriptor_set.c",
+      "sha256": "7dadc91be5dd4951575503046b685e7a964d7840838caa20dfe2d5a1c7d96526",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_descriptor_set.h",
+      "sha256": "1146ad63fa96b054bcb4b24e4b29aae5e9119a07ba839ff42f0a9dae14ad4dd5",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_device.c",
+      "sha256": "05f2f8a8118b68fcd33cb37c7b8cfb83e46ddfa221ae6c77b09d0dd9240f6b74",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_device.h",
+      "sha256": "d1f03df48a42bd38fd66cb2fb3f5b24cd90970571337f2e7de8c5db7301313b9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_device_memory.c",
+      "sha256": "c1999a6bd188ffde267f6a23b73a47391f2bde5ba960799f54d314a2c6c2feb9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_device_memory.h",
+      "sha256": "85f4a964d60b0084edcf1e821172359817086988a573075624b0e9711580114c",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_device_object.json",
+      "sha256": "3c4addf9eff920b165f8edc9be641386e84c987642188dcedc74715ee5eaaf20",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "src/venus/vkr_device_object.py",
+      "sha256": "e14786e523c4327d65a5a119b798f35e8f07695aa145c28da55fbf28da36797d",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_host_copy.c",
+      "sha256": "1f4f6509a90511f2a431d85b68b2fb69d081e871729e0fa2c2382d71980c37ca",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_host_copy.h",
+      "sha256": "5025af96b28329f54bf4c152c938ae955c3fc02b9b27bdf19a58e36f13387652",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_image.c",
+      "sha256": "e0b2cd34c7b54aab0ef1e49c121b152b4892d3bb317813ab2af7d43009d4e35e",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_image.h",
+      "sha256": "5856cc1770390c7de54e0aa7d0af69dd12380e99eb5204d833bd26b8b14bd636",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_instance.c",
+      "sha256": "8e7510998fdb52c9886e113582c41096033a9b059514bb3d314b52b43f5a8cb7",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_instance.h",
+      "sha256": "9e4e3d39a3e25ef81ff33a8fb2141952006e962e5f082e8effecdb3b799b3cea",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_library.c",
+      "sha256": "48773d48a43909c3851a77e09db3dd5c7745350cde7b5891d21cbb12c7258855",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_library.h",
+      "sha256": "bd463e3d3f505c6569cd70954af44106907d4342254d193a53b64bdf7938cbf2",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_metal_helpers.h",
+      "sha256": "024b4209b9aa7d805a0bf5f60d24c2f7a2b843331dc968989c31fbd39d2e19b5",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_metal_helpers.m",
+      "sha256": "88143471cc4d9214ad9e6c4a417e973940c979c7fc4f7237221b64d8bb0a5121",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_physical_device.c",
+      "sha256": "7c9baeeeebddace8ff8fcdb535e132c39ca10ef36ba90febbfcbaf7c020afdc4",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_physical_device.h",
+      "sha256": "15fb5321e343509c1e6f648d5c8cf9cf48b6d55b070bb16659e7e317c8569060",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_pipeline.c",
+      "sha256": "299aeb6811f34f9fe9d945e59aa394b7efb2f60884968ef1b3d1d1e51aa7eb0c",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_pipeline.h",
+      "sha256": "c2bcbec625731fdbe7bb047705e97f44ccbbf82bbc55b0135e95ccc4e955d343",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_query_pool.c",
+      "sha256": "4e253ec1dc0cdf169b737666397749d6e26bad6d178bbfb6a33bf112f147ff5f",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_query_pool.h",
+      "sha256": "3b81df3ab3e7aebb81f82a3ad173c01251ed1f56ea8f4800dc70a924145f0915",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_queue.c",
+      "sha256": "63f15e3409ab43235e2a97eb6227b31cad06f935b0a170d613b321c8455d549d",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_queue.h",
+      "sha256": "7e8952a124c4c421cda3bf05942e1a6dbe1f520bcf465ee2d50f664c7053c5c3",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_render_pass.c",
+      "sha256": "5f166aef83660df8a0a12c2ac233dd5e023e56bc449722f5a20ed8d3405b2c89",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_render_pass.h",
+      "sha256": "da414fb3481d9889c294f3bfab889b92922d42231b128e2be73ad0de068b34f8",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_renderer.c",
+      "sha256": "6c8d246e31e37d1b60d8ff846441a38cda2d74f3aa2808c3d1920415fbd5d872",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_renderer.h",
+      "sha256": "302aa9b83db016976c048798c7a6a1f75ea2d73d93c1891051d0a9e799ea08d2",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_ring.c",
+      "sha256": "018e3aae5ecd3d0939a959750298315f3c81b3bb338c1f75c7fbd8d4c7f4023c",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_ring.h",
+      "sha256": "a80ad3c64052f2cfb5e789c04be8f1582e98384acbe48a8216f4a8301eef3c1b",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_transport.c",
+      "sha256": "d2d2379cd6ec8c5881810dc85cc3254c31b48a568821e37fe3054bf0db111ff5",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus/vkr_transport.h",
+      "sha256": "6804bac8e23b21ac68e99cf1760f89c6acf899f746acc46bb5638b39e7bb1696",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/venus_hw.h",
+      "sha256": "7bc1a8195294d681f4081719e7c4dfea396765e82b5583a2471fad9705aab64e",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl-version.h.meson",
+      "sha256": "eb8fa107bc2e5fb42d5831a2036dae2f7e5c2c89574388d12391817685ed9eb1",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl_context.c",
+      "sha256": "1efec3d14fb8ec5dab7d1c819d844758b95d21c2cf5287cc51d7313d962c8bff",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl_context.h",
+      "sha256": "be4962ff4bf1489650749b36788a753cfee6d647f0cde817e7fab7a87eec0866",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl_fence.c",
+      "sha256": "efc819bac4c4be63cdba549a61718df2ddd25e67a2c55470255b7c905615a33a",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl_fence.h",
+      "sha256": "6a530a3fca1a6f373096adb5afeede76a204951d0b0ccc8b924e56eb7262f48b",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl_hw.h",
+      "sha256": "191ca5cea527949a29e9753b1e31d550f2fed922895d78dabc5c5c3585aa2ff7",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl_protocol.h",
+      "sha256": "094a6e2b210f1d3dd0f1ac254ed8820c1d889e57d2735c0c6194dbc94f3b1ac7",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl_resource.c",
+      "sha256": "3ba1d99775f5b53becba57e9f76b605474f72d67bcfd275d602fda186b686731",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl_resource.h",
+      "sha256": "1e9d03d9bea35c4225491aa6ad7eea297826fe665cabd9801c2425de9d1fa57c",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl_util.c",
+      "sha256": "73eb2c1a36db72610d0710115bb5f4769231f0d7a867540edfca34338e018b9d",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl_util.h",
+      "sha256": "d96d902c2b4d27083e5982fc90c7e887841cce07e0f95f42aa07ae64d9b53b77",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virgl_video_hw.h",
+      "sha256": "9eb9311cd75f865a904c053efb409d3e7b0b2fec6c7b6254c802f3ba5d42f723",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virglrenderer.c",
+      "sha256": "8c0526cb507c9961b96bdc42a24be154e874f1ae863f5aa35d9b1d8c558eec98",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/virglrenderer.h",
+      "sha256": "506ffc8478324d09d441526b4c679a8ef7ba01e8b3a9b72a0cda822af27217cb",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/iov.c",
+      "sha256": "110e3a290262e7d412b74f8acf8a2b483143250e7a3bfae365380788d3dcee03",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/virgl_video.c",
+      "sha256": "f72a5387e1442c89766eba0594de7e3f7321d08431c6865ee0a2f0a016c4c386",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/virgl_video.h",
+      "sha256": "6e0b0fc1bbf2147c9e09cd15c9c18a82207edb3eac5796809e77ceb67b6caa90",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_blitter.c",
+      "sha256": "f76de6361330f5b72c3a4560199761b6a2172b46fa8038c5c2c1b9b2cb804735",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_blitter.h",
+      "sha256": "eaa9aab3b0c8be0f09f7a43b98c0dc7ed2453be4fdc356e23caf9c8a9aba013e",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_debug.c",
+      "sha256": "0d56250c06c4253204be307d73d8cf38c0013075582f6c442182a3c22b778e90",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_debug.h",
+      "sha256": "89f086d99d07d01753de837068fa510e00d6447961f994d3a7bb7d2dbbe5a62f",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_decode.c",
+      "sha256": "fa74df51019af22c73edf8a12643cf5301191104cbe9e48c398d30013864537f",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_formats.c",
+      "sha256": "1b4b48526638b7b16293e7eb552b6d6cbdea44d551358bdc02f17c99b1d86844",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_iov.h",
+      "sha256": "96f664775f72d62d9a90fbb42e47ffd4c47b2c158c9c24e80567b76cde1c323f",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_metal.h",
+      "sha256": "a2768139aa75e0ebce964d6f61b293c9fd7c11b686e1d93fb4d00d5d74203adf",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_metal.m",
+      "sha256": "7b2613eeb03072e1e21156f9dd8dab66a9b7cca4e3e697ba798fe4755c0c4bb5",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_object.c",
+      "sha256": "f24726ad0353d70385c2660d5deeac92297bd66ae5bfe7aa89837d6e421f2205",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_object.h",
+      "sha256": "6b672672540630e98f0a510be8c80d9a7388d4d785ca997450df2e873bc6104b",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_renderer.c",
+      "sha256": "23e46f8af318cf37129e8ddead2d7d10a44ea83c33d6f375cc5d0b47ffabecff",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_renderer.h",
+      "sha256": "a5246c4e7ff685cd4e2f055987d308b2934c7e2a1dd3c9182af07247289071a6",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_shader.c",
+      "sha256": "ae88504a3b3c8b65500a6e189f336f8a201f1de2f3c445ad8404eec67edbb5bc",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_shader.h",
+      "sha256": "0df385cd9953620e9531db813a54fc582594f56364e5bf1efb1e7cd1ba2a2d09",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_strbuf.h",
+      "sha256": "b5909235cf614798d6cc89e6d9236e1653faf14b0493e1e912b68098841cae6f",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_tweaks.c",
+      "sha256": "592e4fbaee3cba4ea5497b292e4f98fceb78120c782e004c9c140f7922217dae",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_tweaks.h",
+      "sha256": "32f6d2fadf5fb23012784a1fd75b840663e24cfcbd120d5a4ef21bba4e475fef",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_video.c",
+      "sha256": "4e9a091446cc4281d6a946c6a7e44c7f8d5a033eb2c123b141d6c1e3bea1363e",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_video.h",
+      "sha256": "e8823e43f67f10c40f5b7112f117fa09940f01d1e6299bc4f7969d93c2dadf1b",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_winsys.c",
+      "sha256": "aca5998bffc656cf98aaacb5bfdefe8ae299a9dbcdbdd8af2f7e676a3e60f4df",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_winsys.h",
+      "sha256": "a32a433e13d8d6104d993b2ffb28d22ba456060f55fab7e1d99ca5946a70d161",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_winsys_egl.c",
+      "sha256": "f4ac7a4d61600ac15221e5219ad64a345bfd1b1db8045ad2f8db5f7a51366a47",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_winsys_egl.h",
+      "sha256": "da68859812de14ed9fdd9a3297ded8c5a2e15d395bb2e1aa16cc71e0a09c85b6",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_winsys_gbm.c",
+      "sha256": "98bc929b99208011608bbfa97687baf45b574a42ec0af29d96aff1c46ff475d8",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_winsys_gbm.h",
+      "sha256": "c18b1f6253b114a3e1d154dbbfd7bb0e57e9faf869634e00c53a0e6ac858b50f",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_winsys_glx.c",
+      "sha256": "2bba0b7f383340ab7bee5b3e7a97a1792f0cf498f3aaf4de49d68c0627f2f373",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "src/vrend/vrend_winsys_glx.h",
+      "sha256": "e5968961c755d6a7e1d6c8bd24771cc6ae965177308aac029b77f1afdf1c27a1",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "subprojects/.gitignore",
+      "sha256": "60da373e56dd1417870217f6aafa9b71da9d8c44342bc1ef60b8119385d0d9d5",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "subprojects/packagefiles/vperfetto/meson.build",
+      "sha256": "51de15c6f3c58d5c657d9870c6fa83db95c246b33a34557c653e9e9367b92d14",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "subprojects/percetto.wrap",
+      "sha256": "bce9f2d978c7dbb08ca58b13561746b701a56ded3ca44e108b53da926abf1904",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "subprojects/perfetto.wrap",
+      "sha256": "52214847ba5f7977b413595d9e0023f00a6b66ca1d5c50c9e488351bea03692e",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "subprojects/sysprof.wrap",
+      "sha256": "6e310349c27da8bf16c3ed695b46df8232321cd289e1356485bc5d3f8dc68f70",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "subprojects/vperfetto.wrap",
+      "sha256": "a7023bbe2e658057f4f080aa53a64897f725a1b9522b5c8040959ff5f5607a61",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "tests/fuzzer/meson.build",
+      "sha256": "70399e9cb9452b45ffc7923cb19d2f9df0f51423fc0e9e8563c6d26540303870",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/fuzzer/virgl_drm_fuzzer.c",
+      "sha256": "3d0c6ce9ce856cdf410d9777f8f9c1c1df664a9a4e10fffeba3ea072ec3d9111",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/fuzzer/virgl_fuzzer.c",
+      "sha256": "a27691d71b9a9ca070faeb589b7200bc0d5ffc703ae09430491694b071fe1a88",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/fuzzer/virgl_fuzzer_from_states.c",
+      "sha256": "ccb9a85a4f53b904755d936a54fd711181ee1dcdb4bfe3ff54f7eb11793e1973",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/large_shader.h",
+      "sha256": "df75e140bfd7f7d0bef0cdc8c8493db2eb9e6447589f131455d0a7fe472a24ac",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "tests/meson.build",
+      "sha256": "9ec1c052ccb53180e5f06592696865994507d9d11eaca0b0fc3e55d24152df10",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/test_fuzzer_formats.c",
+      "sha256": "a1fdb8ad20365ccbbb062b58a8b059775090027b868857561baf33038e1cc3ea",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/test_neptune_init.c",
+      "sha256": "f6159d323d58b67e5f3ddf0e97efcf8ca31950cef2a9634fa8ae8b63605da176",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/test_virgl_cmd.c",
+      "sha256": "f3549bed207a955c2a1deccd6c9d026890469ac8d93487730212b7099e824221",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/test_virgl_fence.c",
+      "sha256": "2947d1b2be820d0d631b316f1590a25b1718326b1cbbab21ab8fa095ba6dbc69",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/test_virgl_gbm_resources.c",
+      "sha256": "9d0c0119d07c6e520157065a2be34c26a0a0a5bd29939d9037fba83bf0a0ac7a",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/test_virgl_init.c",
+      "sha256": "8af1b7121fd23726f69b63a4aef259d88109b03639c2ab48de63eb4ec85db2c1",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/test_virgl_resource.c",
+      "sha256": "0d807c6ca8a8ba439edf6496f1f0090fa1c4dcc81e2a9e03773253472d37693d",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/test_virgl_strbuf.c",
+      "sha256": "af317bad69e7b85e136ad509d0c1fd8032f0c417fe13333f549d2a25713b56ae",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/test_virgl_transfer.c",
+      "sha256": "1b4a82ece4e913834581c76dac5499de07135f0fe8e1232e29cbb600cf6a1707",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/testvirgl.c",
+      "sha256": "393e4d9afc25e948501a852d3aa8a14ce7e54ee950f66d70bb7754224a82e5be",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/testvirgl.h",
+      "sha256": "aed28bd1da7819c9fc84c95faf88638ee87ba28436b55b3b82a84d34aada7187",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/testvirgl_encode.c",
+      "sha256": "e0f0ca545a82c0b5fa86f2fdeef1da3bb390c28e405eae291dd82dc31b174058",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/testvirgl_encode.h",
+      "sha256": "205b62c7d4c702a72a135fe54bc3aa16488da72633872cce0d767a8e921ee197",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "tests/valgrind.suppressions",
+      "sha256": "aba42e40171a371a0b9a6b6d95f4527a123675a21d23bfe3fa79b4f07137ef2b",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    },
+    {
+      "path": "vtest/meson.build",
+      "sha256": "145b9d95dfc7efae8c76a23dcf9a3ecbfcc64a049938c998b8c51b37f7875176",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/threadpool.c",
+      "sha256": "c40c8d0b21bf50ed959da8b432b3ca5bd17a2c6de1980a9bb0ddf262769fb1bd",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/threadpool.h",
+      "sha256": "f10059a29c4ae83389abdbec35775c417a0cb2f8fa0f2b440ba33a28c56f65b9",
+      "spdx_observations": [
+        "MIT"
+      ],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/util.c",
+      "sha256": "a527ed0ee60e8820861188224abfc21a921718e6b83c631feaf30776b9c331be",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/util.h",
+      "sha256": "41e4166348b2a63044c8b22957df94f7518b307ccc9d0cef6fd9d1c2d4a92cd4",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/vtest.h",
+      "sha256": "3b7d90e59b260832b1bd058e7536b0020556847c79d45daaded998617975a423",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/vtest_fuzzer.c",
+      "sha256": "5c0a546fb09d69e82fcc05b36935c1cb66bfcbc67507a277bdff0893c31bf232",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/vtest_main.c",
+      "sha256": "82c4c9361b15c7956caf313a5d2ee54ac9a99608fefdb961de0c86f4e3394d79",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/vtest_protocol.h",
+      "sha256": "d1f83473cd0c6c79ab6f17fe04b7ac4540b6a26f52a710bd5d7f763d632d9fa7",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/vtest_renderer.c",
+      "sha256": "e5557b005208ed02126673780de8a8d20b8f16b0d7f074ab18cb6d10b4562676",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/vtest_server.c",
+      "sha256": "69bc6c2a6a4667da92976f4e40078741ce03ad90b94bad7701c3b184dd2c66f7",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/vtest_server.h",
+      "sha256": "7a3507da5841d322215dbc36f4948c16aeca91dfd3d466ddb6e7b902377d1aea",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/vtest_shm.c",
+      "sha256": "8d28d8b5ba18b00df8eba6dde897fc243cb3ed66bbd5e7f898210e4381841672",
+      "spdx_observations": [],
+      "has_copyright_notice": true
+    },
+    {
+      "path": "vtest/vtest_shm.h",
+      "sha256": "1695bfec92b5f617e1b40528455825eb2c54048cf371c3c504a0309cffe6a4c7",
+      "spdx_observations": [],
+      "has_copyright_notice": false
+    }
+  ],
+  "root_license": "MIT",
+  "scope": "File-level observations, not blanket license clearance",
+  "unresolved": [
+    "Files without SPDX require notice review before redistribution",
+    "Static/dynamic redistribution and modified-source obligations require selected-file and dependency review",
+    "No distribution approval is issued by this Builder"
+  ]
+}

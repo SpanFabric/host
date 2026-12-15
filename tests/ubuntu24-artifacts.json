@@ -1,0 +1,9 @@
+{
+  "proof": "d3af095dd9d948e3be79b6994d740ae02055fcaca5b1b3e7d95d0eb30bbb8b55",
+  "local": "0ffe6234f976c6ec6bd655f255cf92da78ce4b76b8be5c24a0a404782a1e49b7",
+  "lifecycle": "e1ec3439a4bfcbc7dce155f3f7915e9298e76bae0bfde5f157fabdbc887d07ee",
+  "rbuild/src/libvirgl.a": "8f17055f940dfbd77916aaba397e6775ff6bbf5f0cd28efab4302d900ae27996",
+  "rbuild/src/libvirglrenderer.so.1.11.0": "b93402244a821fdb97382a152e414ca6bbb873d1a273de1d054bf3d4ed981968",
+  "sdk-build/src/d3d11/libdxvk_d3d11.so.0.20701": "a90ceeb2df5318f94b1332fdc5eaf876f7d0cfec6f8b95603ccbf74859e9f7a0",
+  "sdk-build/src/dxgi/libdxvk_dxgi.so.0.20701": "a4ce76b6bbdc3895c007b305f9e6286e67a950800ed969e627b207ebb57b8680"
+}

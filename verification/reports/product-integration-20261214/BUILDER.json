@@ -1,0 +1,146 @@
+{
+  "id": "BUILDER-PRODUCT-INTEGRATION-20261214-HOST",
+  "type": "BUILDER_REPORT",
+  "producer": "BUILDER",
+  "role": "BUILDER",
+  "authority": "MANUAL_AUTHORITY",
+  "commit_sha": "d5a05871444e6383125949535d71460581eadc4a",
+  "review_subject_digest": "922eea85f496dc3d8eb6e892d5b92053dadbe712f1cefd598bf425887187d1fb",
+  "created_at": "2026-12-14T12:22:50.502026+00:00",
+  "verdict": "BUILDER_GREEN",
+  "active": true,
+  "report_path": "verification/reports/product-integration-20261214/BUILDER.json",
+  "tree_sha": "fd21e9aa3422837939fbe84957641d66f880930c",
+  "repository": "SpanFabric/host",
+  "branch": "integration/local-product-20261214",
+  "base": "049b28affab53cf9dc7d5206a8af3fd007823422",
+  "manifest": "combination.json",
+  "role_ceiling": "INDEPENDENT_REVIEW_PENDING",
+  "native_windows_python314": {
+    "cmd": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests/verification",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "results": [
+      "Ran 113 tests in 2233.852s",
+      "",
+      "OK (skipped=1)"
+    ],
+    "log_sha256": "fcd0e788e1ea26487a6dd16355e6840e677d7515f956d2ef87612bc1d829247c",
+    "skips": [
+      "test_real_non_windows_bash_fails_native_suitability"
+    ]
+  },
+  "linux_bridge_only": {
+    "cmd": "set -euo pipefail\n d=$(mktemp -d /var/tmp/sg-fixtures.XXXXXXXX)\n cd \"$d\"\n tar -xf -\n mkdir bin\n ln -s \"$(command -v python3)\" bin/python\n export PATH=\"$d/bin:$PATH\"\n python --version\n stat -c '%a %n' .steward/verification-policy.yaml\n python3 -B -m unittest discover -s tests/verification -p 'test_*.py' -v",
+    "results": [
+      "Ran 100 tests in 47.806s",
+      "",
+      "OK (skipped=6)"
+    ],
+    "log_sha256": "f93623d5075cfad546aef890e5b96be07297c44958acda4a671e65e831c1d6f3",
+    "skips": [
+      "test_windows_trusted_runner_prefers_git_bash_over_path_shim",
+      "test_apostrophe_native_conversion_is_lossless",
+      "test_invalid_control_characters_fail_cleanly",
+      "test_native_conversion_preserves_trailing_space",
+      "test_native_path_character_matrix_and_non_injection",
+      "test_real_nonstandard_git_path_fallback_passes_positive_probe"
+    ]
+  },
+  "setup": "WSL Ubuntu 24.04. A mounted NTFS mode mismatch and missing python alias invalidated exploratory Linux bridge runs. Retested with Git archive test inputs at the exact SHA on Linux and a temporary python -> python3 link. Windows-only cases are separate. See platform/local/README.md for the full pinned runtime sequence.",
+  "product": "Fresh pinned Ubuntu build from staging inputs followed by relink and IPC build in the paired candidate checkouts. Separate client 585 and hosts 589/611. Verified each packed blue, green and red surface at 4096 pixels after completion in both processes. 14 IPC tests. Neptune ten software cases and host core lifecycle. Archive in host at the same report path.",
+  "raw_host_sha256": "b25cd210a9e36a7ebcd52dd7dc4a35dca63532b34788fd4640668d26400837f8",
+  "assumption_challenge": "Killed client 493 with pending ticket. Host 495 drained to device_refs 0. Old ticket rejected on a new host despite matching epoch, texture id and generation. Rechecked source hashes and pixel bytes against traces. Initial rejected lifecycle restart in baseline.json, fixed prospectively for BUILDER only.",
+  "history": "Staging-only migration and governance regressions at 118a2a83ff7ac60c2b5b5878a29a24694d1b6615. Hardlink regression covers synthetic inputs only. No reacceptance of INIT-FB-002 or target promotion.",
+  "staging_tests": {
+    "test_active_governance_semantics.py.json": {
+      "cmd": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/verification",
+        "-p",
+        "test_active_governance_semantics.py",
+        "-v"
+      ],
+      "results": [
+        "Ran 57 tests in 562.522s",
+        "",
+        "OK"
+      ],
+      "log_sha256": "c14c32c899f44af46d7715703325688f5097ed5aeb20f9ab562391d9068295e9",
+      "skips": []
+    },
+    "test_bootstrap_preflight.py.json": {
+      "cmd": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/verification",
+        "-p",
+        "test_bootstrap_preflight.py",
+        "-v"
+      ],
+      "results": [
+        "Ran 24 tests in 66.912s",
+        "",
+        "OK (skipped=1)"
+      ],
+      "log_sha256": "6f0586c2fd51ce9bd2bb5abfc5cc424b3ee767a8751e952771ca7760706502f9",
+      "skips": [
+        "test_backslash_report_alias_rejected"
+      ]
+    },
+    "test_initial_target_bootstrap.py.json": {
+      "cmd": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/verification",
+        "-p",
+        "test_initial_target_bootstrap.py",
+        "-v",
+        "-k",
+        "hardlink"
+      ],
+      "results": [
+        "Ran 1 test in 254.031s",
+        "",
+        "OK"
+      ],
+      "log_sha256": "b53376160a141fb338a11e0335f6da6ffa32d9a9151a82e7127ca351acd7e2ef",
+      "skips": []
+    },
+    "test_monorepo_migration.py.json": {
+      "cmd": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/verification",
+        "-p",
+        "test_monorepo_migration.py",
+        "-v"
+      ],
+      "results": [
+        "Ran 25 tests in 288.212s",
+        "",
+        "OK"
+      ],
+      "log_sha256": "abacbe277bc75bfc642a084a937f1d9db19ef4bec820c70ce9e3443921b2203a",
+      "skips": []
+    }
+  },
+  "unix_backslash": "Passed separately in WSL. See docs unix-backslash.log.",
+  "limits": "Experimental private software profile only. No hardware, WAN, WDDM, upload, Draw, Steam or phase closure. Kit SUSPENDED_PENDING_DEBT. No Owner or hosted merge claim. Preserve recovery refs and notes locally. See docs BRANCHES.md and matrix.json."
+}

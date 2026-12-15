@@ -1,0 +1,47 @@
+{
+  "id": "OWNER-ACCEPTANCE-PRODUCT-INTEGRATION-HOST",
+  "type": "ACCEPTANCE",
+  "producer": "OWNER",
+  "role": "OWNER",
+  "authority": "MANUAL_AUTHORITY",
+  "commit_sha": "d5a05871444e6383125949535d71460581eadc4a",
+  "review_subject_digest": "922eea85f496dc3d8eb6e892d5b92053dadbe712f1cefd598bf425887187d1fb",
+  "created_at": "2026-12-15T09:59:35.437240+00:00",
+  "verdict": "ACCEPTED",
+  "active": true,
+  "report_path": "verification/reports/product-integration-20261214/OWNER-ACCEPTANCE.json",
+  "owner_statement": "Ja. Akzeptiert",
+  "provenance": "Explicit human Owner reply in the SpanGPU Codex thread, answering the immediately preceding acceptance question for the three exact material SHAs below. Recorded by Codex.",
+  "repository": "SpanFabric/host",
+  "pr": 7,
+  "accepted_pr_head": "1b29dc8f680c0ef396b49ea3e8d0049625f5f5de",
+  "accepted_base": "049b28affab53cf9dc7d5206a8af3fd007823422",
+  "material_tree": "fd21e9aa3422837939fbe84957641d66f880930c",
+  "combination": {
+    "platform": {
+      "base": "73cead8449dd803a3f911435c53a05c004848c65",
+      "head": "2c386b76e1f2d070bd3823df212d1bdbfc68a5eb",
+      "tree": "72a6a9f450896ed26d8d7cb9c7b31b1d082b5af8",
+      "digest": "b8ffb3ca57af26ea5e63fd889ec3d969ff66fa97e01a8e0514a47453eb8f773a",
+      "pr": 7,
+      "old": "c6758ea2ec838f9548e512ce5d333ed6859fe96d"
+    },
+    "host": {
+      "base": "049b28affab53cf9dc7d5206a8af3fd007823422",
+      "head": "d5a05871444e6383125949535d71460581eadc4a",
+      "tree": "fd21e9aa3422837939fbe84957641d66f880930c",
+      "digest": "922eea85f496dc3d8eb6e892d5b92053dadbe712f1cefd598bf425887187d1fb",
+      "pr": 7,
+      "old": "1b29dc8f680c0ef396b49ea3e8d0049625f5f5de"
+    },
+    "docs": {
+      "base": "199cb97099a72fc845ba42625c22d6020dc50452",
+      "head": "7fec907c2e6e1e89329f2d8c5476d395f4930924",
+      "tree": "259edda052f4e54d1ee682a4272aa201319bf877",
+      "digest": "8bb18832b1b3d0c0c95d00212865ea77eb9b8f5cd247ab9b99939c4837d38fbb",
+      "pr": 6,
+      "old": "1227aba21ff2564e308be6ba857b56dbca6b84ae"
+    }
+  },
+  "breaker_id": "FB-PRODUCT-INTEGRATION-20261214-HOST"
+}

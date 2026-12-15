@@ -157,6 +157,13 @@
       "authorities": [
         "BUILDER"
       ]
+    },
+    {
+      "authorities": [
+        "BUILDER"
+      ],
+      "from": "POST_MERGE_VERIFIED",
+      "to": "BUILDING"
     }
   ],
   "risk_classes": {
