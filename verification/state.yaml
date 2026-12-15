@@ -3,12 +3,12 @@
   "bridge_version": "manual-verification-bridge-v1",
   "repository": "host",
   "authority_mode": "MANUAL_AUTHORITY",
-  "status": "READY_FOR_OWNER_ACCEPTANCE",
-  "previous_status": "INDEPENDENT_REVIEW_PENDING",
+  "status": "ACCEPTED",
+  "previous_status": "READY_FOR_OWNER_ACCEPTANCE",
   "transition": {
-    "from": "INDEPENDENT_REVIEW_PENDING",
-    "to": "READY_FOR_OWNER_ACCEPTANCE",
-    "authority": "FRESH_BREAKER"
+    "from": "READY_FOR_OWNER_ACCEPTANCE",
+    "to": "ACCEPTED",
+    "authority": "OWNER"
   },
   "risk": {
     "class": "R3",
@@ -422,6 +422,19 @@
       "review_subject_digest": "f1bba9b1c9b505687ab79aaaedb123fb3cbfc5228e0cbcc9bbf6cfae5510154c",
       "created_at": "2026-12-15T10:55:49.639958Z",
       "report_path": "verification/reports/product-integration-20261214/UPLOAD-DRAW-BREAKER-REFERENCE.json"
+    },
+    {
+      "id": "OWNER-ACCEPTANCE-UPLOAD-DRAW-HOST",
+      "type": "ACCEPTANCE",
+      "producer": "OWNER",
+      "role": "OWNER",
+      "authority": "MANUAL_AUTHORITY",
+      "commit_sha": "7c9800d2a26e7667d979075fe84c66450bda41c5",
+      "review_subject_digest": "f1bba9b1c9b505687ab79aaaedb123fb3cbfc5228e0cbcc9bbf6cfae5510154c",
+      "created_at": "2026-12-15T14:15:35.959079+00:00",
+      "verdict": "ACCEPTED",
+      "active": true,
+      "report_path": "verification/reports/product-integration-20261214/UPLOAD-DRAW-OWNER-ACCEPTANCE.json"
     }
   ],
   "remediation_inputs": [
