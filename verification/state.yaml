@@ -3,19 +3,19 @@
   "bridge_version": "manual-verification-bridge-v1",
   "repository": "host",
   "authority_mode": "MANUAL_AUTHORITY",
-  "status": "BUILDING",
-  "previous_status": "POST_MERGE_VERIFIED",
+  "status": "INDEPENDENT_REVIEW_PENDING",
+  "previous_status": "BUILDING",
   "transition": {
-    "from": "POST_MERGE_VERIFIED",
-    "to": "BUILDING",
+    "from": "BUILDING",
+    "to": "INDEPENDENT_REVIEW_PENDING",
     "authority": "BUILDER"
   },
   "risk": {
     "class": "R3",
     "reason": "Local SGIP upload/draw profile extension and actual backend command"
   },
-  "review_subject_digest": null,
-  "review_subject_commit": null,
+  "review_subject_digest": "f1bba9b1c9b505687ab79aaaedb123fb3cbfc5228e0cbcc9bbf6cfae5510154c",
+  "review_subject_commit": "7c9800d2a26e7667d979075fe84c66450bda41c5",
   "evidence": [
     {
       "id": "INITIAL-BASELINE-BOOTSTRAP-BUILDER-20260902",
@@ -396,6 +396,19 @@
       "verdict": "PASS",
       "active": false,
       "report_path": "verification/reports/product-integration-20261214/POST-MERGE-VERIFICATION-20261215.json"
+    },
+    {
+      "id": "BUILDER-UPLOAD-DRAW-20261215-HOST",
+      "type": "BUILDER_REPORT",
+      "role": "BUILDER",
+      "producer": "BUILDER",
+      "authority": "MANUAL_AUTHORITY",
+      "active": true,
+      "verdict": "BUILDER_GREEN",
+      "commit_sha": "7c9800d2a26e7667d979075fe84c66450bda41c5",
+      "review_subject_digest": "f1bba9b1c9b505687ab79aaaedb123fb3cbfc5228e0cbcc9bbf6cfae5510154c",
+      "created_at": "2026-12-15T10:54:34.471378+00:00",
+      "report_path": "verification/reports/product-integration-20261214/UPLOAD-DRAW-BUILDER.json"
     }
   ],
   "remediation_inputs": [
