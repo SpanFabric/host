@@ -1,0 +1,25 @@
+{
+  "id": "MERGED-UPLOAD-DRAW-HOST",
+  "type": "MERGE_STATE",
+  "producer": "MERGE_HOSTING_GATE",
+  "role": "MERGE_HOSTING_GATE",
+  "authority": "MANUAL_AUTHORITY",
+  "commit_sha": "4f82a4585d9c896bb915b3b30f167e4d1483e047",
+  "merge_commit_sha": "4f82a4585d9c896bb915b3b30f167e4d1483e047",
+  "review_subject_digest": "f1bba9b1c9b505687ab79aaaedb123fb3cbfc5228e0cbcc9bbf6cfae5510154c",
+  "created_at": "2026-12-15T14:26:23.925306+00:00",
+  "verdict": "MERGED",
+  "active": true,
+  "report_path": "verification/reports/product-integration-20261214/UPLOAD-DRAW-MERGED.json",
+  "tree_sha": "7ee6a1d99de2dc43f52527813a23d4a6cec36fff",
+  "repository": "SpanFabric/host",
+  "pr": 9,
+  "provider": "GitHub",
+  "base": "3d515bc452270c7cda68a8a37c17780e0e0d3f2b",
+  "accepted_head": "9680035e719e4db1023a2b542f2d7ef8fbe4b1d4",
+  "parents": [
+    "3d515bc452270c7cda68a8a37c17780e0e0d3f2b",
+    "9680035e719e4db1023a2b542f2d7ef8fbe4b1d4"
+  ],
+  "merge_url": "https://github.com/SpanFabric/host/commit/4f82a4585d9c896bb915b3b30f167e4d1483e047"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "POST_MERGE_VERIFIED-UPLOAD-DRAW-HOST",
+  "type": "POST_MERGE_VERIFICATION",
+  "producer": "POST_MERGE_WORKFLOW",
+  "role": "POST_MERGE_WORKFLOW",
+  "authority": "MANUAL_AUTHORITY",
+  "commit_sha": "4f82a4585d9c896bb915b3b30f167e4d1483e047",
+  "merge_commit_sha": "4f82a4585d9c896bb915b3b30f167e4d1483e047",
+  "review_subject_digest": "f1bba9b1c9b505687ab79aaaedb123fb3cbfc5228e0cbcc9bbf6cfae5510154c",
+  "created_at": "2026-12-15T14:37:36.268317+00:00",
+  "verdict": "PASS",
+  "active": true,
+  "report_path": "verification/reports/product-integration-20261214/UPLOAD-DRAW-POST-MERGE-VERIFICATION.json",
+  "tree_sha": "7ee6a1d99de2dc43f52527813a23d4a6cec36fff",
+  "repository": "SpanFabric/host",
+  "pr": 9,
+  "independent_original_sha256": "9e4a3c07806415d1f5b9612427c8c6b9c74ba4380587800344bcfe41cb5aa130",
+  "local_archive_commit": "87b79a1fde3aa7b55b2c36c93f751e1be8d20463",
+  "local_archive_sha256": "9b142ad63a3d54340764f0823ad132b0ad47dbcd133ab821e25c2083773ed2a2",
+  "actual_combination": {
+    "platform": [
+      "2ad07eee9182e8dd156e0f330ab9f6f39077cf8b",
+      "fc5928c4572621218a83c5d07cd721d6affb69fa"
+    ],
+    "host": [
+      "4f82a4585d9c896bb915b3b30f167e4d1483e047",
+      "7ee6a1d99de2dc43f52527813a23d4a6cec36fff"
+    ]
+  },
+  "scope": "Negotiated 64x64 RGBA8 Upload, Draw and completion on the local SGIP software profile using llvmpipe.",
+  "tests": {
+    "upload_draw": 6,
+    "legacy_ipc": 14,
+    "independent_additional_groups": 6,
+    "builder_neptune_software_cases": 10
+  },
+  "main_verification_run": 49562425404,
+  "main_integrity_run": 49562425494
+}
