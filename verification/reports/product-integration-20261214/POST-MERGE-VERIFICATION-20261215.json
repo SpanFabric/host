@@ -1,0 +1,27 @@
+{
+  "id": "POST_MERGE_VERIFIED-PRODUCT-INTEGRATION-HOST",
+  "type": "POST_MERGE_VERIFICATION",
+  "producer": "POST_MERGE_WORKFLOW",
+  "role": "POST_MERGE_WORKFLOW",
+  "authority": "MANUAL_AUTHORITY",
+  "commit_sha": "2a0b5ac7c58c951a530903f8f2e76ecee08898f1",
+  "merge_commit_sha": "2a0b5ac7c58c951a530903f8f2e76ecee08898f1",
+  "review_subject_digest": "922eea85f496dc3d8eb6e892d5b92053dadbe712f1cefd598bf425887187d1fb",
+  "created_at": "2026-12-15T10:30:12.093218+00:00",
+  "verdict": "PASS",
+  "active": true,
+  "report_path": "verification/reports/product-integration-20261214/POST-MERGE-VERIFICATION-20261215.json",
+  "tree_sha": "81aa8725b60b2454efcdfe1c88150e9945a5b0ef",
+  "repository": "SpanFabric/host",
+  "pr": 7,
+  "independent_report": "INDEPENDENT-POST-MERGE.json",
+  "original_archive": "independent-post-merge-originals-20261215.zip",
+  "independent_sha256": "dd50dbc278d37fdbe59dd8884adfc09f0e94247fa85742e056ceb95cd407210e",
+  "raw_archive_sha256": "3ff4391e092fd35493d7a17151109848baa6620d231217dcedd2144a5e1238bd",
+  "actual_combination": {
+    "platform": "17ac0cefb34b490b3964151549f9c44d2171b916",
+    "host": "2a0b5ac7c58c951a530903f8f2e76ecee08898f1",
+    "docs": "c26bef426cba06e23259daea902fae2e4b36f8b0"
+  },
+  "scope": "Actual main merge combination; bounded Linux llvmpipe 64x64 RGBA8 separate-process local SGIP software profile only"
+}
